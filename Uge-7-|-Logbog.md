@@ -39,12 +39,13 @@
 
 # Fredag - Projektarbejde  
 
-### Sted:               
-### Tidspunkt:            
+### Sted: Ø8-701-1               
+### Tidspunkt: 08:00            
 ### Tilstede:             
 
 ## Forberedelse:  
-
+Tænkt over projektet og de krav der bliver stillet af os.
+Tænkt over tidsplan og projektforslag, hvordan det skal struktures.
 ## Dagsorden:  
-  
+Projektforslag  
 ## Referat:  
