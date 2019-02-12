@@ -6,7 +6,7 @@ jep@mmmi.sdu.dk
 Hold 5  
 Gruppe 24  
 Gruppemedlemmer:   
-Victor Brendel | vielm18  
+Victor Elmkvist | vielm18  
 Benjamin Nielsen | bniel18  
 Patrick Pilsby | papil18  
 Rami Younes | rayou18  
