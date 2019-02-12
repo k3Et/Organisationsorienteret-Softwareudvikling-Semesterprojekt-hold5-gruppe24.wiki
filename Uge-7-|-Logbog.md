@@ -44,7 +44,7 @@
 ### Tilstede:             
 
 ## Forberedelse:  
-Tænkt over projektet og de krav der bliver stillet af os.
+Tænkt over projektet og de krav der bliver stillet til os.  
 Tænkt over tidsplan og projektforslag, hvordan det skal struktures.
 ## Dagsorden:  
 Projektforslag  
