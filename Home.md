@@ -11,3 +11,5 @@ Patrick Pilsby | papil18
 Rami Younes | rayou18  
 Sebastian Jensen | sejen18  
 Jonas Røpke | jroep18  
+
+Lokale: Ø8-701-1
