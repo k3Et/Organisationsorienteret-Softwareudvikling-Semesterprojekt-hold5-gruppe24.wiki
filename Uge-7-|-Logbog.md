@@ -11,6 +11,7 @@
 * Tag hul på projektforslaget
 ## Referat:  
 * Alle lagde ud med at tage en online analyse, for at få tjekket sin rolle ifølge Belbins model.  
+* Så kom opsætning af GitHub og Discord.  
 * Derefter tog Benjamin ansvar for samarbejdsaftalen, Sebastian for vejlederaftalen og resten stod på projektforslaget.    
 # Tirsdag - Vejledermøde  
 
