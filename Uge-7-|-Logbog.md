@@ -1,14 +1,17 @@
 # Tirsdag - Projektarbejde  
-### Sted:              
-### Tidspunkt:        
-### Tilstede:         
+### Sted: Ø8-701-1             
+### Tidspunkt: 12:00        
+### Tilstede: Benjamin, Rami, Victor, Jonas, Sebastian og Patrick        
 
 ## Forberedelse:  
-
+* Alle sætter sig ind i projekt-casen  
 ## Dagsorden:  
-
+* Få udarbejdet samarbejdsaftale  
+* Få udarbejdet vejlederaftale  
+* Tag hul på projektforslaget
 ## Referat:  
-  
+* Alle lagde ud med at tage en online analyse, for at få tjekket sin rolle ifølge Belbins model.  
+* Derefter tog Benjamin ansvar for samarbejdsaftalen, Sebastian for vejlederaftalen og resten stod på projektforslaget.    
 # Tirsdag - Vejledermøde  
 
 ### Sted:            
