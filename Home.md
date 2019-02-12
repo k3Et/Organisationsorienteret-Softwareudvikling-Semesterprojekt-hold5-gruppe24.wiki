@@ -1,3 +1,4 @@
+Vejledermøde tidspunkt: 15:00  
 Jeppe's information:  
 22102220  
 jep@mmmi.sdu.dk  
