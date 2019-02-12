@@ -1,2 +1,2 @@
-Tidsplan i google sheets: [Tidsplan](https://docs.google.com/spreadsheets/d/1lXyfKrLu7JdNm1JaFB1d_M-QaoaZH4naqEpb6wIyrJM/edit?usp=sharing)
+Tidsplan i google sheets: [Tidsplan](https://docs.google.com/spreadsheets/d/1lXyfKrLu7JdNm1JaFB1d_M-QaoaZH4naqEpb6wIyrJM/edit?usp=sharing)  
 Rammeplan for semester: [Rammeplan](https://docs.google.com/document/d/1rlEu3Bm31rDTx50vJnk2xGREZZaqOJupgl0Gu6znipQ/edit)
