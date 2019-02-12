@@ -1,13 +1,13 @@
-Jeppe's information:
-22102220
-jep@mmmi.sdu.dk
+Jeppe's information:  
+22102220  
+jep@mmmi.sdu.dk  
 
-Hold 5
-Gruppe 24
-Gruppemedlemmer:
-Victor Brendel | vielm18
-Benjamin Nielsen | bniel18
-Patrick Pilsby | papil18
-Rami Younes | rayou18
-Sebastian Jensen | sejen18
-Jonas Røpke | jroep18
+Hold 5  
+Gruppe 24  
+Gruppemedlemmer:   
+Victor Brendel | vielm18  
+Benjamin Nielsen | bniel18  
+Patrick Pilsby | papil18  
+Rami Younes | rayou18  
+Sebastian Jensen | sejen18  
+Jonas Røpke | jroep18  
