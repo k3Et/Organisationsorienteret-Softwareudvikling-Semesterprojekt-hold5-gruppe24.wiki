@@ -13,16 +13,17 @@
 * Alle lagde ud med at tage en online analyse, for at få tjekket sin rolle ifølge Belbins model.  
 * Så kom opsætning af GitHub og Discord.  
 * Derefter tog Benjamin ansvar for samarbejdsaftalen, Sebastian for vejlederaftalen og resten stod på projektforslaget.    
+
 # Tirsdag - Vejledermøde  
 
-### Sted:            
-### Tidspunkt:        
-### Tilstede:         
+### Sted: Ø8-701-1           
+### Tidspunkt: 15:00       
+### Tilstede: Benjamin, Rami, Victor, Jonas, Sebastian og Patrick                
 
 ## Forberedelse:     
 
 ## Dagsorden:  
-  
+*   
 ## Referat:  
   
 # Fredag - Projektarbejde  
