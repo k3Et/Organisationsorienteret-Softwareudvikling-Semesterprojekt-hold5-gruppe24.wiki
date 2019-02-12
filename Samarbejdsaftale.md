@@ -14,7 +14,6 @@ stk. 8 Hvert gruppemedlem har ret til 5 min. pause pr. afviklede studietime. Und
 stk. 1 Med mindre der aftales andet, er der mødepligt til alle forelæsninger for alle gruppens medlemmer.  
 //
 stk. 2 I udgangspunktet er der mødetid hver tirsdag og fredag kl. 8:15, med mindre andet er aftalt.  
-//
 stk. 3 Individuelt fravær aftales i så god tid som muligt og bør minimeres. Årsag udbedes.  
 stk. 4 Ved sygdom og hindringer som ikke kan forudses gives der besked via FB eller Discord.  
   
