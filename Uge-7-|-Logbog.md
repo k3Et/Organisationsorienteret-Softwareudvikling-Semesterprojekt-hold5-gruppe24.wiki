@@ -47,5 +47,7 @@
 Tænkt over projektet og de krav der bliver stillet til os.  
 Tænkt over tidsplan og projektforslag, hvordan det skal struktures.
 ## Dagsorden:  
+* Så vidt muligt få lavet projeketforslaget færdigt. Dvs. problemstilling, faglige og personlige motivation, nuværende viden, rammetidsplan og lidt på gruppeværktøjer.  
+
 Projektforslag  
 ## Referat:  
