@@ -41,7 +41,7 @@
 
 ### Sted: Ø8-701-1               
 ### Tidspunkt: 08:00            
-### Tilstede: Sebastian, Jonas, Patrick, Victor, Rami             
+### Tilstede: Sebastian, Jonas, Patrick, Victor, Rami, Benjamin             
 
 ## Forberedelse:  
 Tænkt over projektet og de krav der bliver stillet til os.  
