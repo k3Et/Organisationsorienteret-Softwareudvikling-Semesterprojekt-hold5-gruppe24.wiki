@@ -51,3 +51,5 @@ Tænkt over tidsplan og projektforslag, hvordan det skal struktures.
 
 Projektforslag  
 ## Referat:  
+Det lykkedes at få færdiggjort store dele af projektforslaget. Det vil sige at de forskellige punkter er blevet udfyldt, men de lige skal tjekkes igennem af de forksellige gruppemedlemmer til til næste gang.  
+Derudover er der blevet lagt en plan for tirsdag.
