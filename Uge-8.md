@@ -15,7 +15,7 @@
 # Tirsdag - Vejledermøde  
 
 ### Sted: Ø8-701-1            
-### Tidspunkt: Tidligst muligt       
+### Tidspunkt: 16:20      
 ### Tilstede:         
 
 ## Forberedelse:     
