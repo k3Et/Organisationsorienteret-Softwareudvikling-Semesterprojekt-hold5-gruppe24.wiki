@@ -14,7 +14,8 @@
 * Snakkede om de grupperoller, vi har fået tildelt  
 * Snakkede om hvilke kodesprog, der kunne bruges. Der bliver peget lidt på JavaScript.  
 * Fik opskrevet nogle krav til systemet.  
-* Optegninger af use cases
+* Optegninger af use cases  
+* Der opstod store diskussioner under nedskrivningen af use cases, om hvor meget og hvor lidt informationer de forskellige aktører skal have adgang til.  
 # Tirsdag - Vejledermøde  
 
 ### Sted: Ø8-701-1            
@@ -25,7 +26,7 @@
 
 ## Dagsorden:  
 * Evt. spg. til use case  
-- Skal borgere kunne se deres journaler?  
+* Skal borgere kunne se deres journaler? Hvor meget skal ledere kunne se? osv. 
 * spg. til underspørgsmål i problemstillingen (underspørgsmål til hver del af systemet eller bare det samlede?)  
 * Krav til systemudviklingen  
 ## Referat:  
