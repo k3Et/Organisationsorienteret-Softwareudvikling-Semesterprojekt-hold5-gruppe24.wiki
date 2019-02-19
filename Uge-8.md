@@ -40,7 +40,7 @@
 * Under nuværende viden, for de ting vi ikke ved, kan man beskrive nogle antagelser vi gør os, og som måske kan påvirke processen senere, hvis antagelserne ikke var helt korrekte.  
 * Kan man løse problemet på en smart måde? Ikke bare løse problemet.  
 * Der forventes at det grundlæggende framework er i Java og JavaFX.  
-* - Ekstra info - Jeppe kan ikke komme i næste uge, men vi kan lave et papir med spørgsmål, fremvisninger osv. som vi så vil få svar på skriftligt. 
+* 'Ekstra info' Jeppe kan ikke komme i næste uge, men vi kan lave et papir med spørgsmål, fremvisninger osv. som vi så vil få svar på skriftligt. 
 
 # Fredag - Projektarbejde  
 
