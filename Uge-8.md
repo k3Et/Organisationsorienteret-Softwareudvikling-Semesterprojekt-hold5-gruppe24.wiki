@@ -16,11 +16,7 @@
 * Fik opskrevet nogle krav til systemet.  
 * Optegninger af use cases  
 * Der opstod diskussioner under nedskrivningen af use cases, om hvor meget og hvor lidt informationer de forskellige aktører skal have adgang til.  
-* Projektforslaget blev hurtigt kigget igennem, men der blev kun fundet små rettelser.  
-* Under nuværende viden, for de ting vi ikke ved, kan man beskrive nogle antagelser vi gør os, og som måske kan påvirke processen senere, hvis antagelserne ikke var helt korrekte.  
-* Kan man løse problemet på en smart måde? Ikke bare løse problemet.  
-* Der forventes at det grundlæggende framework er i Java og JavaFX.  
-* 'Info' Jeppe kan ikke komme i næste uge, men vi kan lave et papir med spørgsmål, fremvisninger osv. som vi så vil få svar på skriftligt.   
+* Projektforslaget blev hurtigt kigget igennem, men der blev kun fundet små rettelser.    
 # Tirsdag - Vejledermøde  
 
 ### Sted: Ø8-701-1            
@@ -41,6 +37,10 @@
 * Brug Belbins roller til at finde ud af, hvor gruppen har styrker og svagheder.  
 * Hvordan vil vi bruge UP i vores projekt? Vi skal kunne beskrive, hvorfor vi brugte de forskellige ting, og hvad vi har fået ud af det.  
 * Få gjort klart, hvad vi forventer af hinanden, og find de grænser gruppen har, så processen kan tilpasses til det.  
+* Under nuværende viden, for de ting vi ikke ved, kan man beskrive nogle antagelser vi gør os, og som måske kan påvirke processen senere, hvis antagelserne ikke var helt korrekte.  
+* Kan man løse problemet på en smart måde? Ikke bare løse problemet.  
+* Der forventes at det grundlæggende framework er i Java og JavaFX.  
+* - Ekstra info - Jeppe kan ikke komme i næste uge, men vi kan lave et papir med spørgsmål, fremvisninger osv. som vi så vil få svar på skriftligt. 
 
 # Fredag - Projektarbejde  
 
