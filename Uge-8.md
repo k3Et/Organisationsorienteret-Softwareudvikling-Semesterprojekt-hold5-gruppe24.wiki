@@ -24,6 +24,7 @@
 
 ## Dagsorden:  
 * Evt. spg. til use case  
+** Skal borgere kunne se deres journaler?  
 * spg. til underspørgsmål i problemstillingen (underspørgsmål til hver del af systemet eller bare det samlede?)  
 * Krav til systemudviklingen  
 ## Referat:  
