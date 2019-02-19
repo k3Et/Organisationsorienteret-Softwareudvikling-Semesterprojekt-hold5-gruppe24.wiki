@@ -21,7 +21,7 @@
 
 ### Sted: Ø8-701-1            
 ### Tidspunkt: 16:20      
-### Tilstede:         
+### Tilstede: Rami, Sebastian, Victor og Patrick        
 
 ## Forberedelse:     
 
