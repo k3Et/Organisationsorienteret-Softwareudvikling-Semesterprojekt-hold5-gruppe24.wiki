@@ -12,6 +12,7 @@
 * Udarbejdelse af use cases  
 ## Referat:  
 * Snakkede om de grupperoller, vi har fået tildelt  
+* Snakkede om hvilke kodesprog, der kunne bruges. Der bliver peget lidt på JavaScript.  
 
 # Tirsdag - Vejledermøde  
 
