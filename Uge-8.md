@@ -1,7 +1,7 @@
 # Tirsdag - Projektarbejde  
 ### Sted: Ø8-701-1             
 ### Tidspunkt: 10:00       
-### Tilstede:         
+### Tilstede: Rami, Sebastian, Victor og Patrick        
 
 ## Forberedelse:  
 * Overvej projektforslagstitel  
@@ -11,7 +11,8 @@
 * Opstilling af krav  
 * Udarbejdelse af use cases  
 ## Referat:  
-  
+* Snakkede om de grupperoller, vi har fået tildelt  
+
 # Tirsdag - Vejledermøde  
 
 ### Sted: Ø8-701-1            
