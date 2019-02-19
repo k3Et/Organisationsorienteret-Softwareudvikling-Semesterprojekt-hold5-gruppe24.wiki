@@ -31,7 +31,11 @@
 * spg. til underspørgsmål i problemstillingen (underspørgsmål til hver del af systemet eller bare det samlede?)  
 * Krav til systemudviklingen  
 ## Referat:  
-  
+* I forhold til problemstillingen og problemet, så er det ikke et samlet system, der dækker alle modulerne, der skal laves. Vi skal vælge mellem 1-2 af modulerne og lave et system ud fra det.  
+* Få opsat nogle rammer, og så få lavet en problemstilling, der dykker ned, indenfor de rammer.  
+* Til organisationsmødet skal der stilles spørgsmål til de krav vi ikke er klar over.  
+* Brug Belbins roller til at finde ud af, hvor gruppen har styrker og svagheder.  
+* Hvordan vil vi bruge UP i vores projekt? Vi skal kunne beskrive, hvorfor vi brugte de forskellige ting, og hvad vi har fået ud af det.  
 # Fredag - Projektarbejde  
 
 ### Sted:               
