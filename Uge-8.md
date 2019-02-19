@@ -13,7 +13,7 @@
 ## Referat:  
 * Snakkede om de grupperoller, vi har fået tildelt  
 * Snakkede om hvilke kodesprog, der kunne bruges. Der bliver peget lidt på JavaScript.  
-
+* Fik opskrevet nogle krav til systemet.
 # Tirsdag - Vejledermøde  
 
 ### Sted: Ø8-701-1            
