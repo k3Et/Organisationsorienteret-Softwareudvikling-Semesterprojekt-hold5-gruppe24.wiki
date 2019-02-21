@@ -56,6 +56,8 @@
 
 ## Referat:  
 * Gruppen blev enige om at fokusere på dagbogsmodulet.  
+* Der er blevet omskrevet i problemstillingen med fornyet problemformulering.  
+* Der er sat et problemtræ ind.  
 
 
 # Fredag - Projektarbejde  
