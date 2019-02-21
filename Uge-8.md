@@ -42,6 +42,22 @@
 * Der forventes at det grundlæggende framework er i Java og JavaFX.  
 * 'Ekstra info' Jeppe kan ikke komme i næste uge, men vi kan lave et papir med spørgsmål, fremvisninger osv. som vi så vil få svar på skriftligt. 
 
+# Torsdag - Discord møde  
+### Sted: Gruppediscorden  
+### Tidspunkt: 10:00  
+### Tilstede: Benjamin, Jonas, Victor, Sebastian, Rami og Patrick  
+
+## Forberedelse:  
+
+## Dagsorden:  
+* Få valg et modul at arbejde på.  
+* Omskriv problemstillingen, så den passer dertil og tilføj problemformulering.  
+* Lav en milepælstidsplan.  
+
+## Referat:  
+* Gruppen blev enige om at fokusere på dagbogsmodulet.  
+
+
 # Fredag - Projektarbejde  
 
 ### Sted:               
