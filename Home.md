@@ -7,7 +7,7 @@ Hold 5
 Gruppe 24  
 Gruppemedlemmer:   
 Victor Elmkvist | vielm18  
-  
+1. Orginasator, 2. Opstarter, 3. Formidler  
 Benjamin Nielsen | bniel18
 1. Kontaktskaber, 2. Koordinator, 3. Formidler  
  
