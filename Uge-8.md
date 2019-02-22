@@ -62,12 +62,12 @@
 
 # Fredag - Projektarbejde  
 
-### Sted:               
-### Tidspunkt:            
-### Tilstede:             
+### Sted: Ø8-701-1              
+### Tidspunkt: 10:00           
+### Tilstede: Benjamin, Victor, Jonas, Rami og Patrick            
 
 ## Forberedelse:  
 
 ## Dagsorden:  
-  
+* Få færdiggjort de sidste detaljer på projektforslag.    
 ## Referat:  
