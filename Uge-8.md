@@ -71,3 +71,5 @@
 ## Dagsorden:  
 * Få færdiggjort de sidste detaljer på projektforslag.    
 ## Referat:  
+* Der blev diskuteret problemtræ, og vi blev aldrig helt sikre på, hvorvidt den sad i skabet eller ej.  
+* Projektforslaget blev afleveret
