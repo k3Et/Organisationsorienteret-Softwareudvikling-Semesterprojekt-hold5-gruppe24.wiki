@@ -4,7 +4,7 @@ Titel - Uge xx
   
 # Tirsdag - Projektarbejde  
 ### Sted:              
-### Tidspunkt:        
+### Tidspunkt: 10:00       
 ### Tilstede:         
 
 ## Forberedelse:  
