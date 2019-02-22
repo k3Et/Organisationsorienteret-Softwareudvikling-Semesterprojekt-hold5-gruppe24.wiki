@@ -7,17 +7,21 @@ Hold 5
 Gruppe 24  
 Gruppemedlemmer:   
 Victor Elmkvist | vielm18  
-1. Orginasator, 2. Opstarter, 3. Formidler  
+1. Organisator, 2. Opstarter, 3. Formidler  
+
 Benjamin Nielsen | bniel18
 1. Kontaktskaber, 2. Koordinator, 3. Formidler  
  
 Patrick Pilsby | papil18  
+1. Formidler, 2. Specialist
   
 Rami Younes | rayou18  
+1. Kontaktskaber, 2. Idémand, 3. Opstarter
   
 Sebastian Jensen | sejen18 
+
    
 Jonas Røpke | jroep18  
-  
+1. Formidler, 2. Koordinator  
 
 Lokale: Ø8-701-1
