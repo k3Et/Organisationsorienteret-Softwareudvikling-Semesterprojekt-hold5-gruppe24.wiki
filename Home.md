@@ -18,7 +18,7 @@ Patrick Pilsby | papil18
 Rami Younes | rayou18  
 1. Kontaktskaber, 2. Idémand, 3. Opstarter
   
-Sebastian Jensen | sejen18 
+Sebastian Jensen | sejen17 
 1. Opstarter, 2. Formidler
    
 Jonas Røpke | jroep18  
