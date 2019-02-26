@@ -18,15 +18,9 @@ Skrive spørgsmål til Jeppe (Vejleder)
 
 # Tirsdag - Vejledermøde  
 
-### Sted:            
-### Tidspunkt:        
-### Tilstede:         
-
-## Forberedelse:     
-
-## Dagsorden:  
-  
-## Referat:  
+### Sted:      NA       
+### Tidspunkt: NA       
+### Tilstede:  NA       
   
 # Fredag - Projektarbejde  
 
