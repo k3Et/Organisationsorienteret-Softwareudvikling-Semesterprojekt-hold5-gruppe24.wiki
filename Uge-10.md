@@ -1,7 +1,7 @@
 # Tirsdag - Projektarbejde  
 ### Sted: Ø8-701-1             
-### Tidspunkt: 10:00       
-### Tilstede: Rami, Sebastian, Victor og Patrick        
+### Tidspunkt: 08:00       
+### Tilstede:      
 
 ## Forberedelse:  
 * Have styr på inceptionsfasens specifikke brugsmønstre  
