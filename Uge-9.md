@@ -30,7 +30,12 @@ Og skal der overhovedet være en afdelingsleder?
 Har Sensum deres egen database eller benytter de en ekstern service?
 
 Vi lavede en aktørliste samt en brugsmønsterliste
+
 Desuden lavede vi et brugsmønsterdiagram
+
+Vi lavede fremgangsmåde til inceptionsfasen
+
+Til sidst gennemgik vi risicier ifht. projektet
 
 # Tirsdag - Vejledermøde  
 
