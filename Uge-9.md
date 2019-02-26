@@ -15,6 +15,9 @@ Skrive spørgsmål til Jeppe (Vejleder)
 
 ## Referat: 
 #Spørgsmål til Jeppe
+
+Der er kommet en powerpoint op om risicier, vi er i tvivl om hvorvidt det er noget vi har en lektion om eller om vi selv skal sætte os ind i det?
+
 Hvad er en ydelse mht. dagbogm og hvad betyder det at den skal autogenereres?
 
 Sagsbehandler - hvad skal denne aktør kunne?
@@ -26,6 +29,8 @@ Skal der overhovedet være en afdelingsleder?
 Har Sensum deres egen database eller benytter de en ekstern service?
 
 Er databasen en sekundær aktør?
+
+Vi regner ikke med at du kan svare på alle spørgsmålene omkring virksomheden, men vi tænkte at det var en god idé at vedlægge dem alligevel.
 
 #Spørgsmål til virksomhedsmøde
 Hvad er en ydelse mht. dagbog - Autogenereres?
