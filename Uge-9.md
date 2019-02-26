@@ -3,9 +3,9 @@ Gruppelog: Forslag til skabelon
 Titel - Uge 09  
   
 # Tirsdag - Projektarbejde  
-### Sted:               
+### Sted:      Ø8-701-1         
 ### Tidspunkt: 10:00       
-### Tilstede:         
+### Tilstede:  
 
 ## Forberedelse:  
 
