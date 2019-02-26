@@ -1,9 +1,9 @@
 Gruppelog: Forslag til skabelon
   
-Titel - Uge xx  
+Titel - Uge 09  
   
 # Tirsdag - Projektarbejde  
-### Sted:              
+### Sted:               
 ### Tidspunkt: 10:00       
 ### Tilstede:         
 
