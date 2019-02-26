@@ -14,7 +14,23 @@ Begyndene arbejde med inceptionsfasen
 Skrive spørgsmål til Jeppe (Vejleder)
 
 ## Referat: 
+Spørgsmål til Jeppe
+Hvad er en ydelse mht. dagbog - Autogenereres?
+Sagsbehandler - hvad skal denne kunne?
+2 ledere? - En for bostedet og en for afdelingen?
+Og skal der overhovedet være en afdelingsleder?
+Har Sensum deres egen database eller benytter de en ekstern service?
+Er databasen en sekundær aktør?
 
+Spørgsmål til virksomhedsmøde
+Hvad er en ydelse mht. dagbog - Autogenereres?
+Sagsbehandler - hvad skal denne kunne?
+2 ledere? - En for bostedet og en for afdelingen?
+Og skal der overhovedet være en afdelingsleder?
+Har Sensum deres egen database eller benytter de en ekstern service?
+
+Vi lavede en aktørliste samt en brugsmønsterliste
+Desuden lavede vi et brugsmønsterdiagram
 
 # Tirsdag - Vejledermøde  
 
