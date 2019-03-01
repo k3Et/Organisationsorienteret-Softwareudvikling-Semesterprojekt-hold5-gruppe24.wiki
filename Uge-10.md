@@ -7,7 +7,7 @@
 * Have styr på inceptionsfasens specifikke brugsmønstre  
 * De to grupper har lavet business casen  
 ## Dagsorden:  
-
+* Læs bedømmelse af og ret projektgrundlag  
 ## Referat:  
 
 # Tirsdag - Vejledermøde  
