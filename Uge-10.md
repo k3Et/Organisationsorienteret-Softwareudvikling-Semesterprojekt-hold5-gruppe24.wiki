@@ -19,7 +19,9 @@
 ## Forberedelse:     
 
 ## Dagsorden:  
-Detaljeret brugmønster
+Detaljeret brugmønster  
+Gennemgå business case  
+Forberede spørgsmål til firma
 
 ### Sted: 
 ### Tidspunkt: 
