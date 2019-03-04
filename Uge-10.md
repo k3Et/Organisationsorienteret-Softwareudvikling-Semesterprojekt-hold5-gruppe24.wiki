@@ -8,6 +8,8 @@
 * De to grupper har lavet business casen  
 ## Dagsorden:  
 * Læs bedømmelse af og ret projektgrundlag  
+* Gennemgå business case  
+* Forberede spørgsmål til firma
 ## Referat:  
 
 # Tirsdag - Vejledermøde  
@@ -20,8 +22,7 @@
 
 ## Dagsorden:  
 Detaljeret brugmønster  
-Gennemgå business case  
-Forberede spørgsmål til firma
+
 
 ### Sted: 
 ### Tidspunkt: 
