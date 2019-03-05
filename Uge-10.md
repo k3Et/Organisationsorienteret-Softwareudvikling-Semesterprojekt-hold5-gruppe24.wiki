@@ -32,6 +32,8 @@
 * Hvor mange kunder råder I over? I forhold til Sensum og konkurrenter  
 * Hvor mange har I ansat i EG Team Online?  
 * Hvor meget fokus har I på sikkerhed i jeres systemer? I forhold til hackere og leaks  
+* Hvor lang tid bruger I på at udvikle, og hvordan har I brugt jeres tid?  
+* Hvor mange ressourcer bruger I på opdatering af jeres systemer?
 
 ## Svar:  
 
