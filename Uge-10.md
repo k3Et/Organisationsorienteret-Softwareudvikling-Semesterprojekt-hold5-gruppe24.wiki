@@ -29,12 +29,16 @@
 ### Sted: ??             
 ### Tidspunkt: 12:00       
 ### Tilstede: Benjamin, Rami, Victor, Sebastian og Patrick     
+## Spørgsmål:  
+* Hvad er en ydelse mht. dagbog - Autogenereres?  
+* Hvor mange aktiviteter og ydelser skal vi kunne forvente at der er? (I forhold til autogeneres)  
+* Hvor meget skal en sagsbehandler have adgang til i forhold til dagbog?  
+* Har Sensum deres egen database eller benytter de en ekstern service? (II forhold til lokalitet)  
+* Hvor mange kunder råder I over? I forhold til Sensum og konkurrenter  
+* Hvor mange har I ansat i EG Team Online?  
+* Hvor meget fokus har I på sikkerhed i jeres systemer? I forhold til hackere og leaks  
 
-## Forberedelse:  
-
-## Dagsorden:  
-
-## Referat:  
+## Svar:  
 
 
 # Fredag - Projektarbejde  
