@@ -41,12 +41,16 @@
 
 # Fredag - Projektarbejde  
 
-### Sted:           
-### Tidspunkt:           
+### Sted: Ø8-       
+### Tidspunkt: kl.10-12           
 ### Tilstede:            
 
 ## Forberedelse:  
+Forståelse af Domain og GSE i det hele taget.  
+Have lavet TA VOP.  
+
 
 ## Dagsorden:  
+Lave Domain
 
 ## Referat:
