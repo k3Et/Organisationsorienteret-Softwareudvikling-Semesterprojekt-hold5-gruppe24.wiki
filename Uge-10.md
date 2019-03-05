@@ -21,8 +21,8 @@
 ## Forberedelse:     
 
 ## Dagsorden:  
-Detaljeret brugmønster  
-
+* Detaljeret brugmønster  
+* Hvor specifik skal underspørgsmålene være. (Hvis fokus er på speed, er sikkerhed og logs så relevante underspørgsmål?)
 
 ### Sted: 
 ### Tidspunkt: 
