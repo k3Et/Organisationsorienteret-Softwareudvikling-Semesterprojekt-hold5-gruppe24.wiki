@@ -41,7 +41,7 @@
 
 # Fredag - Projektarbejde  
 
-### Sted: Ø8-       
+### Sted: Ø8-701-1       
 ### Tidspunkt: kl.10-12           
 ### Tilstede:            
 
