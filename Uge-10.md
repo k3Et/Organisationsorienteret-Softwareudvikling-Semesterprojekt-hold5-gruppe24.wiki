@@ -12,16 +12,9 @@
 * Forberede spørgsmål til firma
 ## Referat:  
 
-# Tirsdag - Vejledermøde  
-
-### Sted: Ikke afholdt           
-### Tidspunkt: Ikke afholdt      
-### Tilstede: Ikke afholdt      
-
-## Forberedelse:     
-
+# Tirsdag - Vejledermøde  **AFLYST**  
 ## Dagsorden:  
-* Detaljeret brugmønster  
+* Detaljeret brugsmønster  
 * Hvor specifik skal underspørgsmålene være. (Hvis fokus er på speed, er sikkerhed og logs så relevante underspørgsmål?)  
 * Fungerer databasen som en sekundær aktør?  
 
