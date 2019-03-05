@@ -12,7 +12,8 @@
 * Forberede spørgsmål til firma
 ## Referat:  
 * Umiddelbart vælger gruppen at lægge fokus på hastighed/tidsbesparelse, og altså ikke sikkerhed i første omgang. Der er dog stadig spørgsmål til, om i hvor høj grad man kan have flere forskellige fokuspunkter.  
-* Der er udvalgt nogle use cases, som der er blevet lavet detaljerede beskrivelser over. Indtil videre kan de, sammen med use case diagrammet, findes i dokumentet 'Use Case - Krav' fra Discorden af.    
+* Der er udvalgt nogle use cases, som der er blevet lavet detaljerede beskrivelser over. Indtil videre kan de, sammen med use case diagrammet, findes i dokumentet 'Use Case - Krav' fra Discorden af.   
+* I inceptionsdokumentet er punkterne prioritering, forretningsområdet og eksisterende løsninger, metode i elaborationsfasen og resurser blevet udfyldt  
 
 # Tirsdag - Vejledermøde  **AFLYST**  
 ## Dagsorden:  
@@ -21,8 +22,8 @@
 * Fungerer databasen som en sekundær aktør?  
 
 # Tirsdag - Virksomhedsmøde  
-### Sted: ??             
-### Tidspunkt: 12:00       
+### Sted: U46             
+### Tidspunkt: 14:15       
 ### Tilstede: Benjamin, Rami, Victor, Sebastian og Patrick     
 ## Spørgsmål:  
 * Hvad er en ydelse mht. dagbog - Autogenereres?  
