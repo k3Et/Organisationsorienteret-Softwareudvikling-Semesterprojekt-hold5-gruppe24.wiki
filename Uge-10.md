@@ -22,7 +22,8 @@
 
 ## Dagsorden:  
 * Detaljeret brugmønster  
-* Hvor specifik skal underspørgsmålene være. (Hvis fokus er på speed, er sikkerhed og logs så relevante underspørgsmål?)
+* Hvor specifik skal underspørgsmålene være. (Hvis fokus er på speed, er sikkerhed og logs så relevante underspørgsmål?)  
+* Fungerer databasen som en sekundær aktør?  
 
 ### Sted: 
 ### Tidspunkt: 
