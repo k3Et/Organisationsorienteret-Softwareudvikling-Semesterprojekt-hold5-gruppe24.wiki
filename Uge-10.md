@@ -11,6 +11,8 @@
 * Gennemgå business case  
 * Forberede spørgsmål til firma
 ## Referat:  
+* Umiddelbart vælger gruppen at lægge fokus på hastighed/tidsbesparelse, og altså ikke sikkerhed i første omgang. Der er dog stadig spørgsmål til, om i hvor høj grad man kan have flere forskellige fokuspunkter.  
+* Der er udvalgt nogle use cases, som der er blevet lavet detaljerede beskrivelser over. Indtil videre kan de, sammen med use case diagrammet, findes i dokumentet 'Use Case - Krav' fra Discorden af.    
 
 # Tirsdag - Vejledermøde  **AFLYST**  
 ## Dagsorden:  
