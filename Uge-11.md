@@ -8,7 +8,8 @@ Titel - Uge 11
 ### Tilstede:     
 
 ## Forberedelse:
-*  Have styr domain-modellen
+* Have styr domain-modellen
+* Lave vores version af en dagbog(GUI, step by step guide).
 
 ## Dagsorden:
 * Lave domain-modellen færdig
@@ -18,21 +19,24 @@ Titel - Uge 11
   
 # Tirsdag - Vejledermøde  
 
-### Sted:            
-### Tidspunkt:        
+### Sted: Ø8-701-1              
+### Tidspunkt: 16:20        
 ### Tilstede:         
 
 ## Forberedelse:     
 
 ## Dagsorden:  
-* Hvor kompliceret skal vores system være? På virksomheds-mødet fik vi en følelse af at det ikke skulle være særligt kompliceret. ("i behøves ikke login","i behøver ikke logging")
+* Hvor kompliceret skal vores system være? På virksomheds-mødet fik vi en følelse af at det ikke skulle være særligt kompliceret. ("i behøves ikke login","i behøver ikke logging").
+
+* Er det relevant at lave en metode der simulerer at data som; name, phone, address, hente fra CPR-registeret?
+
    
 ## Referat:  
   
 # Fredag - Projektarbejde  
 
 ### Sted:               
-### Tidspunkt:            
+### Tidspunkt:             
 ### Tilstede:             
 
 ## Forberedelse:  
