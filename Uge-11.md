@@ -4,7 +4,7 @@ Titel - Uge 11
   
 # Tirsdag - Projektarbejde  
 ### Sted: Ø8-701-1              
-### Tidspunkt: 08:00       
+### Tidspunkt: 11:00       
 ### Tilstede:     
 
 ## Forberedelse:
