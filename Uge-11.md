@@ -26,9 +26,12 @@ Titel - Uge 11
 ## Forberedelse:     
 
 ## Dagsorden:  
+* Gennemgang af vores brugsmønstre.
+
 * Hvor kompliceret skal vores system være? På virksomheds-mødet fik vi en følelse af at det ikke skulle være særligt kompliceret. ("i behøves ikke login","i behøver ikke logging").
 
 * Er det relevant at lave en metode der simulerer at data som; name, phone, address, hente fra CPR-registeret?
+
 
    
 ## Referat:  
