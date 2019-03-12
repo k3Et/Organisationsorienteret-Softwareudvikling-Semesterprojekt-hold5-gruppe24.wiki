@@ -16,6 +16,10 @@ Titel - Uge 11
 * begynde på noget UML, Klasse og Objektdiagram.  
 
 ## Referat:  
+- Vi gennemgår vores forberedte versioner af forslag til GUI.
+- Diskuterer de forskellige forslag. Vigtige punkter var: medicin, menuer, dagsorden.  
+- Efterfølgende laver vi et samlet forslag.
+- Arbejdet på poster til postersession starter.
   
 # Tirsdag - Vejledermøde  
 
@@ -35,7 +39,7 @@ Titel - Uge 11
 
    
 ## Referat:  
-  
+
 # Fredag - Projektarbejde  
 
 ### Sted:               
