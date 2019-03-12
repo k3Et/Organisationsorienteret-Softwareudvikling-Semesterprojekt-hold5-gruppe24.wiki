@@ -8,12 +8,12 @@ Titel - Uge 11
 ### Tilstede: Benjamin, Sebastian, Patrick, Rami og Victor.
 
 ## Forberedelse:
-* Have styr domain-modellen
+* Have styr domain-modellen.
 * Lave vores version af en dagbog(GUI, step by step guide).
 
 ## Dagsorden:
-* Lave domain-modellen færdig
-* Begynde på noget UML, Klasse og Objektdiagram.  
+* Lave domain-modellen færdig.
+* Begynde på noget UML, Klasse og Objektdiagram.
 - Begynde på poster.
 
 ## Referat:  
@@ -21,6 +21,7 @@ Titel - Uge 11
 - Diskuterer de forskellige forslag. Vigtige punkter var: medicin, menuer, dagsorden.  
 - Efterfølgende laver vi et samlet forslag.
 - Arbejdet på poster til postersession starter.
+- Inceptionsdokument påbegyndt.
   
 # Tirsdag - Vejledermøde  
 
@@ -41,7 +42,7 @@ Titel - Uge 11
 
 - Hvad indebærer postersession, er det på samme måde som sidst?
 
-- 
+- Hvordan skal tidsplanen være i posteren? (milepæl eller overordnet tidsplan)
 
    
 ## Referat:  
