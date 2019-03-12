@@ -22,7 +22,8 @@ Titel - Uge 11
 - Efterfølgende laver vi et samlet forslag.
 - Arbejdet på poster til postersession starter.
 - Inceptionsdokument påbegyndt.
-  
+- Domænemodel fortsat
+
 # Tirsdag - Vejledermøde  
 
 ### Sted: Ø8-701-1              
