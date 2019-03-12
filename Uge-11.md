@@ -23,6 +23,7 @@ Titel - Uge 11
 - Arbejdet på poster til postersession starter.
 - Inceptionsdokument påbegyndt.
 - Domænemodel fortsat
+- Viden om database til Java: [Docs](https://docs.oracle.com/javase/8/docs/api/index.html?java/sql/package-summary.html)
 
 # Tirsdag - Vejledermøde  
 
