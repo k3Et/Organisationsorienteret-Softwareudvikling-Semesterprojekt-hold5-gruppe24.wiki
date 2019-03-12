@@ -5,7 +5,7 @@ Titel - Uge 11
 # Tirsdag - Projektarbejde  
 ### Sted: Ø8-701-1              
 ### Tidspunkt: 11:00       
-### Tilstede:     
+### Tilstede: Benjamin, Sebastian, Patrick, Rami og Victor.
 
 ## Forberedelse:
 * Have styr domain-modellen
@@ -13,7 +13,8 @@ Titel - Uge 11
 
 ## Dagsorden:
 * Lave domain-modellen færdig
-* begynde på noget UML, Klasse og Objektdiagram.  
+* Begynde på noget UML, Klasse og Objektdiagram.  
+- Begynde på poster.
 
 ## Referat:  
 - Vi gennemgår vores forberedte versioner af forslag til GUI.
@@ -36,6 +37,11 @@ Titel - Uge 11
 
 * Er det relevant at lave en metode der simulerer at data som; name, phone, address, hente fra CPR-registeret?
 
+- Hvornår på dagen ligger postersession?
+
+- Hvad indebærer postersession, er det på samme måde som sidst?
+
+- 
 
    
 ## Referat:  
@@ -47,6 +53,7 @@ Titel - Uge 11
 ### Tilstede:             
 
 ## Forberedelse:  
+- Lav resume af buisness case.
 
 ## Dagsorden:  
   
