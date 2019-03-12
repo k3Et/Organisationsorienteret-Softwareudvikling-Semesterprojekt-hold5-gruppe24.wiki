@@ -44,6 +44,8 @@ Titel - Uge 11
 
 - Hvordan skal tidsplanen være i posteren? (milepæl eller overordnet tidsplan)
 
+- Hvordan er buisness case resumeet og skal vi skrive en samlet konklusion.
+
    
 ## Referat:  
 
