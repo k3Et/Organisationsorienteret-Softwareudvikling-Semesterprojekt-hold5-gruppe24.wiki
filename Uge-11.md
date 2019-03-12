@@ -1,5 +1,3 @@
-Gruppelog: Forslag til skabelon
-  
 Titel - Uge 11 
   
 # Tirsdag - Projektarbejde  
@@ -50,16 +48,37 @@ Titel - Uge 11
 
    
 ## Referat:  
+- Vi diskuterede vores manglende gruppemedlem.
+- Vi gennemgik Use Cases startende med aktørlisten.
+- Use Case diagram bør opdeles.
+- Medicinkort som sekundær aktør.
+- Hvilken rolle har man i systemet? Rolleopdeling frem for hierarkisk.
+- Fjern systemrettigheder "rollen" ikke har brug for.
+- Læs RBAC. En bruger har en rolle som giver nogle rettigheder. En bruger kan godt have flere roller.
+Derfor tildel roller til en bruger frem for en bruger til en rolle.
+- De ting vi ikke nødvendigvis ved kan vi antage. F.eks. vi ikke ved at der er et cpr-register kan vi godt antage der er et. Vi kan godt antage at der er visse funktionaliteter. 
+- De ting vi antager skal vises som eksterne systemer.
+- Posteren må gerne være "sexet".
+- Tidsplan -> Hvornår vil vi levere hvad. Overordnet tidsplan/leveranceplan.
+- Problemet(Poster) = Problemstillingen.
+- Buisness Case: Tag det der er produktrelevant. 
+- GDPR det nye er at man skal kunne dokumentere data. Kunden har ret til at anmode om at blive slettet. Afvejning er større mod virksomheden end personen. GDPR er ikke bare ret. Det er en afvejning. 
+- Der er lagt op til diskussion i alle lag af databeskyttelse. 
+- Det er ikke al data, der behøver at være personfølsomt. 
+- Vi skal være mere specifikke når vi siger relevant. 
+- Vurder Risici: Det kan vi gøre noget ved, det kan vi ikke gøre noget ved, det accepterer vi.  
 
 # Fredag - Projektarbejde  
 
-### Sted:               
-### Tidspunkt:             
+### Sted: 
+### Tidspunkt: 10:00        
 ### Tilstede:             
 
 ## Forberedelse:  
 - Lav resume af buisness case.
 
 ## Dagsorden:  
-  
+- Lav poster færdig.
+- Arbejd videre med inceptionsdokumentet. 
+
 ## Referat:  
