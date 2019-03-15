@@ -70,9 +70,9 @@ Derfor tildel roller til en bruger frem for en bruger til en rolle.
 
 # Fredag - Projektarbejde  
 
-### Sted: 
+### Sted: Ø8-701-1 
 ### Tidspunkt: 10:00        
-### Tilstede:             
+### Tilstede: Victor, Patrick, Rami, Benjamin, Sebastian.          
 
 ## Forberedelse:  
 - Lav resume af buisness case.
