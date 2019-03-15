@@ -82,3 +82,4 @@ Derfor tildel roller til en bruger frem for en bruger til en rolle.
 - Arbejd videre med inceptionsdokumentet. 
 
 ## Referat:  
+- Vi blev færdige med et nyt "sexet" design til posteren.
