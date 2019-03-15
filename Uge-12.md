@@ -1,14 +1,14 @@
 Titel - Uge 12
   
 # Tirsdag - Projektarbejde  
-### Sted:        
+### Sted: Ø8-701-1
 ### Tidspunkt: 10:00    
 ### Tilstede:         
 
 ## Forberedelse:  
 
 ## Dagsorden:
-Forbered posterfremlæggelse.  
+- Forbered posterfremlæggelse.  
 
 ## Referat:  
   
