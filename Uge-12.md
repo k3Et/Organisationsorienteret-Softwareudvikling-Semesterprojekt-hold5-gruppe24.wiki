@@ -14,7 +14,7 @@ Titel - Uge 12
 ## Referat:  
 * Vi startede dagen ud med at debatere hvem der skulle op og fremlægge.
 * Dererfter gennemgik vi vores poster og lavede tidsplan, som var det sidste vi manglede på posteren.
-*   
+   
 # Tirsdag - Postersession  
 
 ### Sted:U166            
@@ -22,11 +22,11 @@ Titel - Uge 12
 ### Tilstede: Ordstyrer: Sebastian, Fremlæggere: Victor, *****, Referent: Benjamin, Feedbacker: *****         
 
 ## Forberedelse:     
-Lavet poster og fundet ud af hvem der skal fremlægge
+* Lavet poster og fundet ud af hvem der skal fremlægge
 ## Dagsorden:  
-Hængt poster op og ser rundt på andres poster.
-Se og fremlæg poster.
-Midtvejsevaluering.  
+* Hængt poster op og ser rundt på andres poster.
+* Se og fremlæg poster.
+* Midtvejsevaluering.  
 ## Referat:  
   
 # Fredag - Projektarbejde  
