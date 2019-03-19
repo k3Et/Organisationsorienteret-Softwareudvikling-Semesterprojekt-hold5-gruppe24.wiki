@@ -12,6 +12,7 @@
 ## Referat:  
 * Vi startede dagen ud med at debatere hvem der skulle op og fremlægge.
 * Dererfter gennemgik vi vores poster og lavede tidsplan, som var det sidste vi manglede på posteren.
+* Vi splittede op og lavede tidsplan, i mens lavede halvdelen af gruppen inceptionsdokument.
    
 # Tirsdag - Postersession  
 
