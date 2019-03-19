@@ -2,8 +2,8 @@ Titel - Uge 12
   
 # Tirsdag - Projektarbejde  
 ### Sted: Ø8-701-1
-### Tidspunkt: 08:00    
-### Tilstede:         
+### Tidspunkt: 10:00    
+### Tilstede: Benjamin, Patrick, Sebastian, Rami og Victor         
 
 ## Forberedelse: 
 - Læs posteren igennem. 
