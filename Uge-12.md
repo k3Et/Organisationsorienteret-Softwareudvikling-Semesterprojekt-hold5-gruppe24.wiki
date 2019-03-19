@@ -1,5 +1,3 @@
-Titel - Uge 12
-  
 # Tirsdag - Projektarbejde  
 ### Sted: Ø8-701-1
 ### Tidspunkt: 10:00    
