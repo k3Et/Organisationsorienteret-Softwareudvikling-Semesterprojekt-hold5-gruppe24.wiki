@@ -17,7 +17,7 @@
 
 ### Sted:U166            
 ### Tidspunkt: 15-18        
-### Tilstede: Ordstyrer: Sebastian, Fremlæggere: Victor, *****, Referent: Benjamin, Feedbacker: *****         
+### Tilstede: Ordstyrer: Sebastian, Fremlæggere: Victor, Rami, Referent: Benjamin, Feedbacker: Patrick         
 
 ## Forberedelse:     
 * Lavet poster og fundet ud af hvem der skal fremlægge
