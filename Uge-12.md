@@ -12,17 +12,21 @@ Titel - Uge 12
 - Forbered posterfremlæggelse.  
 
 ## Referat:  
-  
-# Tirsdag - Vejledermøde  
+* Vi startede dagen ud med at debatere hvem der skulle op og fremlægge.
+* Dererfter gennemgik vi vores poster og lavede tidsplan, som var det sidste vi manglede på posteren.
+*   
+# Tirsdag - Postersession  
 
-### Sted:            
-### Tidspunkt:        
-### Tilstede:         
+### Sted:U166            
+### Tidspunkt: 15-18        
+### Tilstede: Ordstyrer: Sebastian, Fremlæggere: Victor, *****, Referent: Benjamin, Feedbacker: *****         
 
 ## Forberedelse:     
-
+Lavet poster og fundet ud af hvem der skal fremlægge
 ## Dagsorden:  
-  
+Hængt poster op og ser rundt på andres poster.
+Se og fremlæg poster.
+Midtvejsevaluering.  
 ## Referat:  
   
 # Fredag - Projektarbejde  
