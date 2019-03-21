@@ -29,14 +29,17 @@
 * Midtvejsevaluering.  
 ## Referat:  
   
-# Fredag - Projektarbejde  
+# Torsdag - Projektarbejde  
 
-### Sted:               
-### Tidspunkt:            
-### Tilstede:             
+### Sted: Ø8-701-1               
+### Tidspunkt: 08:00-12:00            
+### Tilstede: Benjamin, Rami, Victor, Sebastian og Patrick             
 
 ## Forberedelse:  
 
 ## Dagsorden:  
-  
+* Undersøg hvad vi mangler i inceptionsdokument.
+* Sæt forskellige folk i gruppen til opgaver.
+* Diskuter om vi skal mødes fredag.  
 ## Referat:  
+* Vi startede ud med at finde frem til hvad vi manglede i vores inceptionsdokument og rettede de mangler og unødvendige ting vi også havde skrevet
