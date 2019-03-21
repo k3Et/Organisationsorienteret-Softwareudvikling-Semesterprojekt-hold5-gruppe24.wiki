@@ -42,4 +42,4 @@
 * Sæt forskellige folk i gruppen til opgaver.
 * Diskuter om vi skal mødes fredag.  
 ## Referat:  
-* Vi startede ud med at finde frem til hvad vi manglede i vores inceptionsdokument og rettede de mangler og unødvendige ting vi også havde skrevet
+* Vi startede ud med at finde frem til hvad vi manglede i vores inceptionsdokument og rettede de mangler og unødvendige ting vi også havde skrevet.
