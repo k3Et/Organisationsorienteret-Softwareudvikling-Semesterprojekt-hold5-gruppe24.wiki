@@ -43,3 +43,7 @@
 * Diskuter om vi skal mødes fredag.  
 ## Referat:  
 * Vi startede ud med at finde frem til hvad vi manglede i vores inceptionsdokument og rettede de mangler og unødvendige ting vi også havde skrevet.
+* Der blevet redigeret brugsmønstersdiagram, supplerende krav, domæne model og business case.
+
+### Spørgsmål til Jeppe
+* 
