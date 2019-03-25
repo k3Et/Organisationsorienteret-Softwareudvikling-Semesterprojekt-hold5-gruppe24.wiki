@@ -12,8 +12,8 @@ Læs 03 elaborationsfasen - iteration #1 igennem: [03](https://docs.google.com/d
   
 # Tirsdag - Vejledermøde  
 
-### Sted:            
-### Tidspunkt:        
+### Sted: U8            
+### Tidspunkt: 15:15-17:00        
 ### Tilstede:         
 
 ## Forberedelse:     
