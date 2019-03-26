@@ -36,8 +36,8 @@ Læs 03 elaborationsfasen - iteration #1 igennem: [03](https://docs.google.com/d
   
 # Fredag - Projektarbejde  
 
-### Sted:               
-### Tidspunkt:            
+### Sted: Ø8-701-1               
+### Tidspunkt:12:00            
 ### Tilstede:             
 
 ## Forberedelse:  
