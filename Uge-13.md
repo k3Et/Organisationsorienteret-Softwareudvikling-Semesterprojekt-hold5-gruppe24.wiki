@@ -33,7 +33,15 @@ Læs 03 elaborationsfasen - iteration #1 igennem: [03](https://docs.google.com/d
 ## Dagsorden:  
 * Jeppe forelægger Scrum  
 ## Referat:  
-  
+* Vi snakker om de forskellige elementer i Scrum   
+* Jeppe fortæller at de estimere i t-shirt størrelser: f.eks. xs < 1/4 day og at man selv kan vælge   
+* Jeppe forklarer omkring at product owner kan være en skygge og at det ikke nødvendigvis er en enkelt person.
+* Product owner er what og when i en hvis grad, team er how.
+* Mere snak omkring hvad der vil laves end værktøje til dokumentation af det man har fundet frem til.
+* ScrumMaster skal faciliter arbejde, ved f.eks. problemer. Han skal gøre at teamet har bedst mulighed for at udføre deres arbejde.
+* Krav, Design, Kode, Test skal vi prøve at udføre i en parallel udvikling.
+* Definition of Done, skal man have i tankerne og fokus på igennem sprintet.
+* 
 # Fredag - Projektarbejde  
 
 ### Sted: Ø8-701-1               
