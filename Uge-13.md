@@ -19,7 +19,7 @@ Læs 03 elaborationsfasen - iteration #1 igennem: [03](https://docs.google.com/d
 3. Release backlog   
 4. Sprint 1   
 5. Sprint 2 
-   
+* Derefter lavede vi klassediagram over domænelag.   
 # Tirsdag - Vejledermøde  
 
 ### Sted: U8            
