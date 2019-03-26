@@ -1,6 +1,6 @@
 # Tirsdag - Projektarbejde  
 ### Sted: Ø8-701-1             
-### Tidspunkt: Skal besluttes        
+### Tidspunkt: 10:00       
 ### Tilstede:         
 
 ## Forberedelse:  
