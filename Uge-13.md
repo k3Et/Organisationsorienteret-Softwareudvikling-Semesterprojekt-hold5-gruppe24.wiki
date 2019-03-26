@@ -13,7 +13,13 @@ Læs 03 elaborationsfasen - iteration #1 igennem: [03](https://docs.google.com/d
 * Vi startede ud med at snakke omkring projektrapport og værktøjet Overleaf.
 * Victor: Product Owner, Benjamin: ScrumMaster, Sebastian: Product Owner/Team Rami, Patrick: Team
 * Vi snakkede igennem hvad vi forstår af Scrum og hvilke roller vi skal påtage os og hvad roller foretager sig.
-  
+* Vi splittede op og lavede:  
+1.  Feature backlog   
+2. Produkt backlog   
+3. Release backlog   
+4. Sprint 1   
+5. Sprint 2 
+   
 # Tirsdag - Vejledermøde  
 
 ### Sted: U8            
