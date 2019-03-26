@@ -52,5 +52,5 @@ Læs 03 elaborationsfasen - iteration #1 igennem: [03](https://docs.google.com/d
 ## Forberedelse:  
 
 ## Dagsorden:  
-  
+1. Daily Scrum  
 ## Referat:  
