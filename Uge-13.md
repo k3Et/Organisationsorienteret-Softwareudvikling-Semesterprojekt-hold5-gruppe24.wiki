@@ -29,9 +29,9 @@ Læs 03 elaborationsfasen - iteration #1 igennem: [03](https://docs.google.com/d
 ### Tilstede:         
 
 ## Forberedelse:     
-
+* Læst omkring elaborationfasen.
 ## Dagsorden:  
-  
+* Jeppe forelægger Scrum  
 ## Referat:  
   
 # Fredag - Projektarbejde  
