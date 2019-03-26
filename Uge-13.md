@@ -19,7 +19,9 @@ Læs 03 elaborationsfasen - iteration #1 igennem: [03](https://docs.google.com/d
 3. Release backlog   
 4. Sprint 1   
 * Derefter lavede vi klassediagram over domænelag.
-* Vi startede ud med at lave brugeropsætning   
+* Vi startede ud med at lave brugeropsætning
+* Der blev også lavet dagbogsnotat
+* Rapport blev layout mæssig lavet.     
 # Tirsdag - Vejledermøde  
 
 ### Sted: U8            
