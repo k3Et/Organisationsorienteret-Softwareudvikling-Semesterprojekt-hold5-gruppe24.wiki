@@ -6,6 +6,7 @@
 ## Forberedelse:  
 Læs 03 elaborationsfasen - iteration #1 igennem: [03](https://docs.google.com/document/d/19bw3iOMcfhskI6jL-qoqRvDD7o3ELXO9PvZeo6p3QcY/edit)
 ## Dagsorden:  
+* Hurtigt kursus i Overleaf.  
 * Debater hvad forløbet går ud på og opdater tidsplan i forhold til #1 iteration.
 * Lave opgave 3, 03 Elaborationsfasen. https://docs.google.com/document/d/19bw3iOMcfhskI6jL-qoqRvDD7o3ELXO9PvZeo6p3QcY/edit#
 ## Referat:  
