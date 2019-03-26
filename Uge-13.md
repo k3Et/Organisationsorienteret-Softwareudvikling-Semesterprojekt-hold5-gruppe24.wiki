@@ -43,6 +43,7 @@ Læs 03 elaborationsfasen - iteration #1 igennem: [03](https://docs.google.com/d
 * Definition of Done, skal man have i tankerne og fokus på igennem sprintet.
 * Sprint backlog er lavet ud fra priotering i produktbacklog
 * User story: As a |user|, I can |execute|, so I can |reason|
+* ScrumBut, er at man bruger Scrum, men måske noget andet eller ikke bruger noget
 # Fredag - Projektarbejde  
 
 ### Sted: Ø8-701-1               
