@@ -41,6 +41,7 @@ Læs 03 elaborationsfasen - iteration #1 igennem: [03](https://docs.google.com/d
 * ScrumMaster skal faciliter arbejde, ved f.eks. problemer. Han skal gøre at teamet har bedst mulighed for at udføre deres arbejde.
 * Krav, Design, Kode, Test skal vi prøve at udføre i en parallel udvikling.
 * Definition of Done, skal man have i tankerne og fokus på igennem sprintet.
+* Sprint backlog er lavet ud fra priotering i produktbacklog
 * 
 # Fredag - Projektarbejde  
 
