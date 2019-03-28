@@ -47,11 +47,14 @@ Læs 03 elaborationsfasen - iteration #1 igennem: [03](https://docs.google.com/d
 # Fredag - Projektarbejde  
 
 ### Sted: Ø8-701-1               
-### Tidspunkt:12:00            
+### Tidspunkt: 12:00            
 ### Tilstede:             
 
 ## Forberedelse:  
 
 ## Dagsorden:  
 1. Daily Scrum  
+2. ProductBacklog skal laves færdig
+3. SprintBacklog skal laves udrfa productbacklog
+
 ## Referat:  
