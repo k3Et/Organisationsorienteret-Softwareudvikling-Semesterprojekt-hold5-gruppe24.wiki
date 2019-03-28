@@ -51,8 +51,9 @@ Læs 03 elaborationsfasen - iteration #1 igennem: [03](https://docs.google.com/d
 ### Tilstede:             
 
 ## Forberedelse:  
-
-## Dagsorden:  
+* Tænk over din rolle i projekt og hvor du kan yde mest.
+## Dagsorden:   
+* Skal have debateret ScrumRoller og hvordan vi bruger Scrum  
 1. Daily Scrum  
 2. ProductBacklog skal laves færdig
 3. SprintBacklog skal laves udrfa productbacklog
