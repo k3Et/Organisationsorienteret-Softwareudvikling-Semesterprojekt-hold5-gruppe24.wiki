@@ -60,3 +60,4 @@ Læs 03 elaborationsfasen - iteration #1 igennem: [03](https://docs.google.com/d
 
 ## Referat:  
 * Vi startede ud med at holde daily scrum, hvor vi snakkede om hvad vi lavede sidst, hvad vi skal lave nu og om der var nogen problemer.
+* Vi ændrede og fik lavet SprintBacklog og begyndte på at programmere videre på Roller og begyndte på Medicine klassen.
