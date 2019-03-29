@@ -59,3 +59,4 @@ Læs 03 elaborationsfasen - iteration #1 igennem: [03](https://docs.google.com/d
 3. SprintBacklog skal laves udrfa productbacklog
 
 ## Referat:  
+* Vi startede ud med at holde daily scrum, hvor vi snakkede om hvad vi lavede sidst, hvad vi skal lave nu og om der var nogen problemer.
