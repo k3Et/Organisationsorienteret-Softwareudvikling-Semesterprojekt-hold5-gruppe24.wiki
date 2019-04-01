@@ -1,18 +1,19 @@
 # Tirsdag - Projektarbejde  
-### Sted:              
-### Tidspunkt:        
+### Sted: Ø8-701-1              
+### Tidspunkt: 10:00        
 ### Tilstede:         
 
 ## Forberedelse:  
 
 ## Dagsorden:  
-
+* Daily Scrum
+* Forberedelse til virksomhedsmøde
 ## Referat:  
   
-# Tirsdag - Vejledermøde  
+# Tirsdag - Virksomhedsmøde  
 
-### Sted:            
-### Tidspunkt:        
+### Sted: U26            
+### Tidspunkt: 14:15-16:00        
 ### Tilstede:         
 
 ## Forberedelse:     
