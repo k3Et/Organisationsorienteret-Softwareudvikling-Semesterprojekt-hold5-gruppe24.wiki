@@ -9,7 +9,7 @@
 * Daily Scrum
 * Forberedelse til virksomhedsmøde
 ## Referat:  
-  
+* Vi har besluttet at antage at vores system for oplysninger online omkring medicin, som kan blive givet.  
 # Tirsdag - Virksomhedsmøde  
 
 ### Sted: U26            
