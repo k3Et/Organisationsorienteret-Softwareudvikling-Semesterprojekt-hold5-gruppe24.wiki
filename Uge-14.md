@@ -19,7 +19,13 @@
 ## Forberedelse:     
 
 ## Dagsorden:  
-  
+Dagsorden
+
+    Velkommen ved ordstyrer (ca. 5 minutter)
+    Spørgsmål til EG Team online fra panel – ca. 40 minutter
+    Pause – ca. 10 minutter
+    Spørgsmål fortsat – ca. 35 minutter
+    Afrunding ved kunderepræsentanten – ca. 10 minutter  
 ## Referat:  
   
 # Fredag - Projektarbejde  
