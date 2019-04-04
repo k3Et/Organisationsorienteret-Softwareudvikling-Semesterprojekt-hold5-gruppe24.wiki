@@ -1,7 +1,7 @@
 # Tirsdag - Projektarbejde  
 ### Sted: Ø8-701-1              
 ### Tidspunkt: 10:00        
-### Tilstede:         
+### Tilstede: Victor, Benjamin, Rami, Patrick         
 
 ## Forberedelse:  
 
@@ -9,7 +9,8 @@
 * Daily Scrum
 * Forberedelse til virksomhedsmøde
 ## Referat:  
-* Vi har besluttet at antage at vores system for oplysninger online omkring medicin, som kan blive givet.  
+* Vi har besluttet at antage at vores system for oplysninger online omkring medicin, som kan blive givet. 
+* Rettigheder blev knyttet til GUI og login-system 
 # Tirsdag - Virksomhedsmøde  
 
 ### Sted: U26            
@@ -27,11 +28,10 @@ Dagsorden
     Spørgsmål fortsat – ca. 35 minutter
     Afrunding ved kunderepræsentanten – ca. 10 minutter  
 ## Referat:  
-  
+Se Google Drev dokument  
 # Fredag - Projektarbejde  
-
-### Sted:               
-### Tidspunkt:            
+### Sted: Ø8-701-1              
+### Tidspunkt: 10:00           
 ### Tilstede:             
 
 ## Forberedelse:  
