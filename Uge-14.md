@@ -32,10 +32,11 @@ Se Google Drev dokument
 # Fredag - Projektarbejde  
 ### Sted: Ø8-701-1              
 ### Tidspunkt: 10:00           
-### Tilstede:             
+### Tilstede: Rami, Benjamin, Victor, Sebastian, Patrick            
 
 ## Forberedelse:  
 
 ## Dagsorden:  
   
 ## Referat:  
+* Diverse kode-problemer blev løst
