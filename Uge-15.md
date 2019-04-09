@@ -22,11 +22,12 @@ Vi blev enig om:
 1. At den ansatte skal komme direkte til en patient liste hvor de skal vælge hvem og skrive dagbog på. 
 2. At lederen får en menu med flere muligheder. 
 
+- Ret Victor fejl (Empolyee Roles) 
   
 # Tirsdag - Vejledermøde  
 
 ### Sted: Ø8-701-1            
-### Tidspunkt:        
+### Tidspunkt: kl. 13.30        
 ### Tilstede: Sebastian, Rami, Victor, Benjamin, Patrick         
 
 ## Forberedelse:     
@@ -37,7 +38,8 @@ Vi blev enig om:
 
 * Derudover vil vi også komme ind på noget forventningsafstemning, af det færdige produkt.  
 ## Referat:  
-  
+- Snakket Database, Vi burde faktisk bruge det. 
+- VUM kig den igennem og husk og brug termer.   
 # Fredag - Projektarbejde  
 
 ### Sted:               
