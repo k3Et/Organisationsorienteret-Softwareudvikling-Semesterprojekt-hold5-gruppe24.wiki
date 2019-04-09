@@ -16,6 +16,11 @@ Daliy Scrum kl. 10.30.
 1. Delte op hvem der lavede hvad
 2. Nogle forsatte og andre begyndte på noget nyt
 
+- Vi har snakkede en del om design af selve GUI delen. 
+- Vi har også snakket meget om hvordan det skal være efter man har logget ind. 
+Vi blev enig om: 
+1. At den ansatte skal komme direkte til en patient liste hvor de skal vælge hvem og skrive dagbog på. 
+2. At lederen får en menu med flere muligheder. 
 
   
 # Tirsdag - Vejledermøde  
