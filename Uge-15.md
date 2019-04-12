@@ -63,3 +63,9 @@ Fjern relations knap i assignroller.
 Handler på at der SKAL stå noget i selve noten når den gemme (Det giver en null pointer)
 
 Store problemer med at gemme en diaryNote efter vi fik patienter ind og man kunne vælge dem. 
+
+
+- Lones feedback 
+Vi skal kigge på vores lag fordeling (Vi overlader meget til vores  GUI). 
+Lave writtenNote lokal. 
+get writtenNote istedet for at obList. 
