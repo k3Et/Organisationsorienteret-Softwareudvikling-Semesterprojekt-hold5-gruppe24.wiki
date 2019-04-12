@@ -51,4 +51,6 @@ Vi blev enig om:
 ## Dagsorden:  
 - Standup meeting kl.8.30  
 ## Referat:  
+Husk at skrive at vi har lavet om i rollerne - ListOfRelation er knyttet til Users i stedet for klassen Employee. 
+
 
