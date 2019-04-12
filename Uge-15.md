@@ -61,3 +61,5 @@ Vi skal huske at bruger og borger ikke skal have en rolle inden den er givet. (f
 Fjern relations knap i assignroller. 
 
 Handler på at der SKAL stå noget i selve noten når den gemme (Det giver en null pointer)
+
+Store problemer med at gemme en diaryNote efter vi fik patienter ind og man kunne vælge dem. 
