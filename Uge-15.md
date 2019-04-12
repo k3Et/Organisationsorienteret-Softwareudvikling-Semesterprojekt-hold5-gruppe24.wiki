@@ -56,3 +56,6 @@ Husk at skrive at vi har lavet om i rollerne - ListOfRelation er knyttet til Use
 Victor har arbejdet på database 
 Rami og Seb har arbejdet på dagbogs noterne (hvordan de gemme og vises)
 Benjamin og Patrick har arbejdet på roller og relationer. 
+
+Vi skal huske at bruger og borger ikke skal have en rolle inden den er givet. (fjern rolle i constroctor hos user).
+Fjern relations knap i assignroller. 
