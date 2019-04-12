@@ -59,3 +59,5 @@ Benjamin og Patrick har arbejdet på roller og relationer.
 
 Vi skal huske at bruger og borger ikke skal have en rolle inden den er givet. (fjern rolle i constroctor hos user).
 Fjern relations knap i assignroller. 
+
+Handler på at der SKAL stå noget i selve noten når den gemme (Det giver en null pointer)
