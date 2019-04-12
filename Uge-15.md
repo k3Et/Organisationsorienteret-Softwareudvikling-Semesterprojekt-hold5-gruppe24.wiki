@@ -53,4 +53,6 @@ Vi blev enig om:
 ## Referat:  
 Husk at skrive at vi har lavet om i rollerne - ListOfRelation er knyttet til Users i stedet for klassen Employee. 
 
-
+Victor har arbejdet på database 
+Rami og Seb har arbejdet på dagbogs noterne (hvordan de gemme og vises)
+Benjamin og Patrick har arbejdet på roller og relationer. 
