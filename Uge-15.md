@@ -42,12 +42,13 @@ Vi blev enig om:
 - VUM kig den igennem og husk og brug termer.   
 # Fredag - Projektarbejde  
 
-### Sted:               
-### Tidspunkt:            
-### Tilstede:             
+### Sted: Ø8-701-1              
+### Tidspunkt: 08.15           
+### Tilstede: Sebastian, Rami, Victor, Benjamin, Patrick.            
 
 ## Forberedelse:  
 
 ## Dagsorden:  
-  
+- Standup meeting kl.8.30  
 ## Referat:  
+
