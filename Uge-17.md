@@ -24,13 +24,13 @@
 
 ## Referat:  
   
-# Tirsdag - Vejledermøde  
-
-### Sted:            
-### Tidspunkt:        
+# Tirsdag - Kodepræsentation  
+### Sted: U-hundrede-nogen-af-fyrre          
+### Tidspunkt: 14:00        
 ### Tilstede:         
 
 ## Forberedelse:     
+* Præsentation af kode og brugsmønstre  
 
 ## Dagsorden:  
   
