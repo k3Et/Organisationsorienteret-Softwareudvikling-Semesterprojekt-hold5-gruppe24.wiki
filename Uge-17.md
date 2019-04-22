@@ -22,6 +22,9 @@
 ## Forberedelse:  
 
 ## Dagsorden:  
+* Lav/ret brugsmønstre/diagrammer for systemet      
+* Lav præsentation til fremvisningen  
+* Refactoring af Patient
 
 ## Referat:  
   
