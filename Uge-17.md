@@ -11,11 +11,12 @@
 * Rapport.  
 
 ## Referat:  
-
+* Rapporten blev skrevet på. Metodeafsnittet blev overordnet færdiggjort og der blev sat brugsmønstre ind.  
+* En version af systemet der kan fremvises blev færdiggjort.
 
 # Tirsdag - Projektarbejde  
 ### Sted:              
-### Tidspunkt:        
+### Tidspunkt: 08:00       
 ### Tilstede:         
 
 ## Forberedelse:  
@@ -43,7 +44,11 @@
 ### Tilstede:             
 
 ## Forberedelse:  
+* Patient skal ændres til Resident.  
+* Man skal logges ind på et User objekt og altså ikke bare en String.    
 
 ## Dagsorden:  
-  
+* Færdiggør kode til første sprint.  
+* Færdiggør rapport til første sprint.
+
 ## Referat:  
