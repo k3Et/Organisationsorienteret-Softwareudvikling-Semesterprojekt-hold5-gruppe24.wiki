@@ -15,7 +15,7 @@
 * En version af systemet der kan fremvises blev færdiggjort.
 
 # Tirsdag - Projektarbejde  
-### Sted:              
+### Sted: Det sædvanlige sted             
 ### Tidspunkt: 08:00       
 ### Tilstede:         
 
