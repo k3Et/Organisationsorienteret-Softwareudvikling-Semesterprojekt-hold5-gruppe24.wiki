@@ -17,16 +17,19 @@
 # Tirsdag - Projektarbejde  
 ### Sted: Det sædvanlige sted             
 ### Tidspunkt: 08:00       
-### Tilstede:         
+### Tilstede: Benjamin, Sebastian, Rami, Victor, Patrick         
 
 ## Forberedelse:  
 
 ## Dagsorden:  
 * Lav/ret brugsmønstre/diagrammer for systemet      
 * Lav præsentation til fremvisningen  
-* Refactoring af Patient
+* Refactoring af Patient til Resident
 
 ## Referat:  
+* Det er besluttet, at opbygningen af rolle-systemet skal indgå i målet for projektet  
+* Der er blevet flyttet et par metoder fra GUI-laget til Domain-laget  
+* Brugsmønsterdiagrammer, pakkediagram og klassediagram er udarbejdede
   
 # Tirsdag - Kodepræsentation  
 ### Sted: U-hundrede-nogen-af-fyrre          
