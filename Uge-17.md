@@ -40,7 +40,16 @@
 * Præsentation af kode og brugsmønstre  
   
 ## Referat:  
-*   
+* Inceptionsdokumentet skal kunne stå alene og have sørget for alle grundstenene til projektet (Ikke at vi kunne have gjort det anderledes).  
+  
+* Lille loginbox i hjørnet i stedet for i centreret?  
+* Siden skal fremhæve det vi gerne vil have brugeren til at se  
+* Dårlig kontrast i forhold til hvid på lys baggrund  
+* Større knapper også  
+* Overvej mængden af klik
+* Overvejelser på hvorfor fuld skærm  
+* Overvej om man skal kunne skrive til ikke-tilknyttede borgere i forhold til utilsigtede hændelser  
+* Dataafgrænsningen skal måske kun gælde mellem rolle-funktioner og/eller bosteder (Alle ansatte skal kunne se det samme, men ikke hvis de er på forskellige bosteder). Vi behøver måske ikke gå så langt ned i afgrænsningen. (Selvom det måske bruges sådan andre steder). Det er et valg vi selv skal tage.  
 
 # Fredag - Projektarbejde  
 
