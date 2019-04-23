@@ -33,16 +33,15 @@
   
 # Tirsdag - Kodepræsentation  
 ### Sted: U-hundrede-nogen-af-fyrre          
-### Tidspunkt: 14:00        
-### Tilstede:         
+### Tidspunkt: 15:00        
+### Tilstede: Benjamin, Rami, Sebastian, Victor, Patrick        
 
 ## Forberedelse:     
 * Præsentation af kode og brugsmønstre  
-
-## Dagsorden:  
   
 ## Referat:  
-  
+*   
+
 # Fredag - Projektarbejde  
 
 ### Sted:               
