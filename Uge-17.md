@@ -15,7 +15,7 @@
 * En version af systemet der kan fremvises blev færdiggjort.
 
 # Tirsdag - Projektarbejde  
-### Sted: Det sædvanlige sted             
+### Sted: Ø8-701-1            
 ### Tidspunkt: 08:00       
 ### Tilstede: Benjamin, Sebastian, Rami, Victor, Patrick         
 
@@ -29,8 +29,7 @@
 ## Referat:  
 * Det er besluttet, at opbygningen af rolle-systemet skal indgå i målet for projektet  
 * Der er blevet flyttet et par metoder fra GUI-laget til Domain-laget  
-* Brugsmønsterdiagrammer, pakkediagram, klassediagram og sekvensdiagram er udarbejdede  
-* CSS er tilføjet til systemet  
+* Brugsmønsterdiagrammer, pakkediagram og klassediagram er udarbejdede
   
 # Tirsdag - Kodepræsentation  
 ### Sted: U-hundrede-nogen-af-fyrre          
