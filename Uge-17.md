@@ -29,7 +29,8 @@
 ## Referat:  
 * Det er besluttet, at opbygningen af rolle-systemet skal indgå i målet for projektet  
 * Der er blevet flyttet et par metoder fra GUI-laget til Domain-laget  
-* Brugsmønsterdiagrammer, pakkediagram og klassediagram er udarbejdede
+* Brugsmønsterdiagrammer, pakkediagram, klassediagram og sekvensdiagram er udarbejdede  
+* CSS er tilføjet til systemet  
   
 # Tirsdag - Kodepræsentation  
 ### Sted: U-hundrede-nogen-af-fyrre          
