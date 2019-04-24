@@ -51,6 +51,19 @@
 * Overvej om man skal kunne skrive til ikke-tilknyttede borgere i forhold til utilsigtede hændelser  
 * Dataafgrænsningen skal måske kun gælde mellem rolle-funktioner og/eller bosteder (Alle ansatte skal kunne se det samme, men ikke hvis de er på forskellige bosteder). Vi behøver måske ikke gå så langt ned i afgrænsningen. (Selvom det måske bruges sådan andre steder). Det er et valg vi selv skal tage.  
 
+# Onsdag- Projektarbejde  
+### Sted: Et sted i TEK  
+### Tidspunkt: 12:00  
+### Tilstede: Benjamin, Victor, Rami, Patrick  
+
+## Forberedelse:  
+
+## Dagsorden:  
+
+## Referat:  
+* Hvis der er nogle punkter i rapporten, som vi ikke kan udfylde, kan vi skrive vores tanker om, hvordan vi har tænkt os at udfylde det.  
+* 
+  
 # Fredag - Projektarbejde  
 
 ### Sted:               
