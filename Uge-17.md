@@ -66,9 +66,9 @@
   
 # Fredag - Projektarbejde  
 
-### Sted:               
-### Tidspunkt:            
-### Tilstede:             
+### Sted: TEK               
+### Tidspunkt: 08:00           
+### Tilstede: Benjamin, Sebastian, Victor og Patrick (Rami er ualmindeligt forsinket)            
 
 ## Forberedelse:  
 * Patient skal ændres til Resident.  
