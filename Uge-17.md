@@ -79,3 +79,4 @@
 * Færdiggør rapport til første sprint.
 
 ## Referat:  
+* I projekt casen står der, at visse ydelser skal autogenereres, men på baggrund af virksomhedsmødet fik vi at vide, at dette ikke var relevant. Det skal beskrives i rapporten et sted.
