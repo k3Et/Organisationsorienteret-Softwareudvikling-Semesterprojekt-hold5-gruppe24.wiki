@@ -1,7 +1,7 @@
 # Tirsdag - Projektarbejde  
 ### Sted: Ø8-701-1       
 ### Tidspunkt: 08:00        
-### Tilstede: Victor, Patrick, Rami og Benjamin.      
+### Tilstede: Victor, Patrick, Rami og Benjamin. (Sebastian syg, med på discord)      
 
 ## Forberedelse:  
 
