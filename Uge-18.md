@@ -1,5 +1,5 @@
 # Tirsdag - Projektarbejde  
-### Sted: Ø7-701-1       
+### Sted: Ø8-701-1       
 ### Tidspunkt: 08:00        
 ### Tilstede: Victor,      
 
