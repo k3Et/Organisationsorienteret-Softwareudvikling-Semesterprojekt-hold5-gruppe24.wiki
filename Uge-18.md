@@ -17,7 +17,6 @@
 [ChoiceBox](https://stackoverflow.com/questions/31605585/javafx-how-to-save-the-selected-from-choicebox)
 # Tirsdag - Vejledermøde  
 
-![ProjektBacklog](https://scontent-arn2-1.xx.fbcdn.net/v/t1.15752-9/59305872_1323642467786506_5917624554817060864_n.jpg?_nc_cat=105&_nc_ht=scontent-arn2-1.xx&oh=7a7a6b13b11db13469860f4c0af879c4&oe=5D2A1534)
 ### Sted:            
 ### Tidspunkt:        
 ### Tilstede:         
@@ -64,7 +63,8 @@ Huske at kernen er at selve system med flere bosteder.
 Vi skal have gjort så vi kan vælge mellem forskellige bosteder.
 
 Det handler om hvordan vi produktet og have en samtale omkring hvorfor design valg vi har taget og 
-  
+
+![ProjektBacklog](https://scontent-arn2-1.xx.fbcdn.net/v/t1.15752-9/59305872_1323642467786506_5917624554817060864_n.jpg?_nc_cat=105&_nc_ht=scontent-arn2-1.xx&oh=7a7a6b13b11db13469860f4c0af879c4&oe=5D2A1534)  
 # Fredag - Projektarbejde  
 
 ### Sted:               
