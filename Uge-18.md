@@ -13,6 +13,8 @@
 * Vi tog en fælles snak omkring vores dagligdag. Vi har sat op en dagligplan for hvordan vi skal bruge vores. Vi starter ud med dailyscrum 30 min efter vi er mødt op. Vi har planlagt at have 5 minutter pause hver time. Have en 30 minutter pause til frokost midt i løbet af dagen. Til sidst holder vi 30 minutter til at opdatere sprint backlog og andre værktøjer.
 * Vi delte op og have to grupper, den ene gruppe lavede det automatiserede medicinnotat og den anden gruppe lavede database. 
 
+### Bilag:
+[ChoiceBox](https://stackoverflow.com/questions/31605585/javafx-how-to-save-the-selected-from-choicebox)
 # Tirsdag - Vejledermøde  
 
 ### Sted:            
