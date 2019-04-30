@@ -24,6 +24,43 @@
 ## Dagsorden:  
   
 ## Referat:  
+Noter til vejldermøde d. 30:
+
+Inceptionfeedback:
+Har ikke ting med.
+Skriver feedback til os.
+
+Rapport:
+Feedback næste tirsdag.
+
+KodeReview:
+Tages på næste tirsdag
+
+SprintBacklog:
+Estimering:
+Når man laver estimering, tager man laveste og øverste og debater om hvorfor den ene mener det tager kort tid og den anden kommer
+med til argument om hvorfor det vil tage lang tid og finder ud af om de kan komme til en fællesløsning.
+
+
+Produktbacklog:
+Have underkategorier efter storeopgaver.
+Bryder storeopgaver ned til små opgaver.
+Sortering af backlog iforhold til estimering.
+
+Beslutninger:
+Vælger en der tager beslutninger for at løse diskussioner. 
+Når man sætter ting sammen, kommer man frem til nogle justeringer.
+Tager dem, der har bedst argumenter.
+Hvis man har en diskussion, vælger man en der tager beslutninger og så høre argumenterne fra begge side og tager beslutningerne.
+Taletid og vælger. 
+
+Jeppe vil hellere vide om vi er kommet i mål på den rigtige måde end selve målet.
+
+Koncepter fra VUM? Begreber, processer og artefakter.
+Huske at kernen er at selve system med flere bosteder.
+Vi skal have gjort så vi kan vælge mellem forskellige bosteder.
+
+Det handler om hvordan vi produktet og have en samtale omkring hvorfor design valg vi har taget og 
   
 # Fredag - Projektarbejde  
 
