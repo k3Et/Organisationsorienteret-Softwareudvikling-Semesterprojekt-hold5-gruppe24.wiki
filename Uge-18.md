@@ -67,12 +67,12 @@ Det handler om hvordan vi produktet og have en samtale omkring hvorfor design va
 ![ProjektBacklog](https://scontent-arn2-1.xx.fbcdn.net/v/t1.15752-9/59305872_1323642467786506_5917624554817060864_n.jpg?_nc_cat=105&_nc_ht=scontent-arn2-1.xx&oh=7a7a6b13b11db13469860f4c0af879c4&oe=5D2A1534)  
 # Fredag - Projektarbejde  
 
-### Sted:               
-### Tidspunkt:            
+### Sted: Ø8-701-1               
+### Tidspunkt: 10:00-14:30           
 ### Tilstede:             
 
 ## Forberedelse:  
-
+Vi fik afvide i GSE at vi skulle have et sekvensdiagram i design: Arkitektur, det kan findes når Lone ligger fremlæggelsen ud.
 ## Dagsorden:  
   
 ## Referat:  
