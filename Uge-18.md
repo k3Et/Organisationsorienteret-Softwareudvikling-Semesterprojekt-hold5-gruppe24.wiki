@@ -19,7 +19,7 @@
 
 ### Sted:            
 ### Tidspunkt:        
-### Tilstede:         
+### Tilstede: Victor, Benjamin, Patrick        
 
 ## Forberedelse:     
 
@@ -69,7 +69,7 @@ Det handler om hvordan vi produktet og have en samtale omkring hvorfor design va
 
 ### Sted: Ø27-602-2               
 ### Tidspunkt: 10:00-14:30           
-### Tilstede:             
+### Tilstede: Victor, Benjamin, Rami, Patrick            
 
 ## Forberedelse:  
 Vi fik afvide i GSE at vi skulle have et sekvensdiagram i design: Arkitektur, det kan findes når Lone ligger fremlæggelsen ud.
