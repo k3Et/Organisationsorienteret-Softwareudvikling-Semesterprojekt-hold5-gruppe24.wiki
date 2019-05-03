@@ -78,3 +78,5 @@ Daily Scrum
 Projekt
 ScrumBacklog  
 ## Referat:  
+Vi startede ud med daily scrum, hvor vi kom frem til nogle løsningsforslag til vores Database, da vi have nogen problemer med at gemme notater på en beboer hvis en anden allerede havde skrevet på beboeren.    
+Vi splittede op i 2 programmering par og lavede forskellige opgaver.   
