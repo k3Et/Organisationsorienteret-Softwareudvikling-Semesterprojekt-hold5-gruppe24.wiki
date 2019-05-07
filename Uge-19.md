@@ -29,8 +29,8 @@ Titel - Uge 19
 
 ## Dagsorden:  
  
-•        Feedback fra begge afleveringer. 
-•        Kode Review
+* Feedback fra begge afleveringer. 
+* Kode Review
 
   
 ## Referat:  
