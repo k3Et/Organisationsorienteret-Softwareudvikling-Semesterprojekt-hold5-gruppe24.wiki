@@ -28,6 +28,10 @@ Titel - Uge 19
 ## Forberedelse:     
 
 ## Dagsorden:  
+ 
+•        Feedback fra begge afleveringer. 
+•        Kode Review
+
   
 ## Referat:  
   
