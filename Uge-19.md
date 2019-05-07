@@ -20,9 +20,9 @@ Titel - Uge 19
   
 # Tirsdag - Vejledermøde  
 
-### Sted:            
+### Sted: Det sædvanlige sted           
 ### Tidspunkt: 16:20       
-### Tilstede:         
+### Tilstede: Benjamin, Victor, Rami, Sebastian, Patrick        
 
 ## Forberedelse:     
 
