@@ -5,7 +5,7 @@ Titel - Uge 19
 # Tirsdag - Projektarbejde  
 ### Sted: Det sædvanlige sted             
 ### Tidspunkt: 08:00       
-### Tilstede:         
+### Tilstede: Benjamin, Victor, Rami, Sebastian, Patrick        
 
 ## Forberedelse:  
 
