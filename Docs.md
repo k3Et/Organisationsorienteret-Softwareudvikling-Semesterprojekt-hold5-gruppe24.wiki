@@ -15,3 +15,6 @@ Projektrapport:
 
 Filmappe:  
 - https://drive.google.com/drive/folders/1gTMWI_Szanfdtt42gyjeIF2-ZI3TWzSE?usp=sharing
+
+Diagrammer, der mangler:
+- [https://docs.google.com/document/d/18HrFkxOG8nlO9Zkakxi-8stLI5DJgFQQi3NmuuAM26k/edit?usp=sharing](https://docs.google.com/document/d/18HrFkxOG8nlO9Zkakxi-8stLI5DJgFQQi3NmuuAM26k/edit?usp=sharing)
