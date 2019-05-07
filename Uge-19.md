@@ -17,6 +17,7 @@ Titel - Uge 19
 * Diagrammer bliver lavet.  
 * Dagbogsnotater er koblet op med databasen.  
 * Bosteders forbindelse med databasen er done.  
+* Permissions fungerer
   
 # Tirsdag - Vejledermøde  
 
