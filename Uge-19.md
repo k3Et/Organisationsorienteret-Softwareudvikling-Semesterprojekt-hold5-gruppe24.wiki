@@ -8,15 +8,20 @@ Titel - Uge 19
 ### Tilstede: Benjamin, Victor, Rami, Sebastian, Patrick        
 
 ## Forberedelse:  
+* Victor har færdiglavet grundelementerne til opsætning af bostederne i databasen.  
 
-## Dagsorden:  
-
+## Dagsorden:    
 ## Referat:  
+* En smule oprydning i kode.  
+* Controller fungerer som en slags facade mellem Domain og GUI, mens DatabaseHandler fungerer mellem Domain og Data. (DatabaseHandler bliver måske slettet senere, og Database bliver til den nye facade).  
+* Diagrammer bliver lavet.  
+* Dagbogsnotater er koblet op med databasen.  
+* Bosteders forbindelse med databasen er done.  
   
 # Tirsdag - Vejledermøde  
 
 ### Sted:            
-### Tidspunkt:        
+### Tidspunkt: 16:20       
 ### Tilstede:         
 
 ## Forberedelse:     
