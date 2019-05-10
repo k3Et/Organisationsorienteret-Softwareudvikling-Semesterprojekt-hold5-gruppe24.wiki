@@ -62,3 +62,4 @@ Titel - Uge 19
 ## Dagsorden:  
 * Kigge på VUM(?)    
 ## Referat:  
+* Rettede databasen i fællesskab
