@@ -53,9 +53,9 @@ Titel - Uge 19
 
 # Fredag - Projektarbejde  
 
-### Sted:               
-### Tidspunkt:            
-### Tilstede:             
+### Sted: Ø28-507A-2               
+### Tidspunkt: 08:00            
+### Tilstede: Sebastian, Victor, Rami, Patrick, Benjamin (Over Discord)             
 
 ## Forberedelse:  
 
