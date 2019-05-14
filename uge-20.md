@@ -14,13 +14,13 @@ Titel - Uge 20
   
 # Tirsdag - møde omkring eksamen  
 
-### Sted:            
-### Tidspunkt:        
-### Tilstede:         
-
-## Forberedelse:     
+### Sted: U110           
+### Tidspunkt: 12:00       
+### Tilstede: Hele gruppen        
 
 ## Dagsorden:  
+PowerPoint: https://docs.google.com/presentation/d/12iYE0qKTcMKpT3vEPFxo99yNy9PqXoKfaqFU3xZ2vOc/edit
+
   
 ## Referat:  
   
