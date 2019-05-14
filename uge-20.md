@@ -41,7 +41,17 @@ gruppen snakker i 5 min hver. Derefter er det den individuelle del af eksamen.
 
 * Spg, kan det passe at vi skulle have lavet databasen igennem Java??
   
+# Onsdag- Projektarbejde  
 
+### Sted:               
+### Tidspunkt:            
+### Tilstede:             
+
+## Forberedelse:  
+
+## Dagsorden:  
+  
+## Referat:  
 
 # Torsdag- Projektarbejde  
 
