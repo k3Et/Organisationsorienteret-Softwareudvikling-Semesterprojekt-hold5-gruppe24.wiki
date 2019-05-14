@@ -3,9 +3,9 @@ Gruppelog: Forslag til skabelon
 Titel - Uge xx  
   
 # Tirsdag - Projektarbejde  
-### Sted:              
-### Tidspunkt:        
-### Tilstede:         
+### Sted: Thorvalds              
+### Tidspunkt: 10:00     
+### Tilstede: Alle       
 
 ## Forberedelse:  
 
