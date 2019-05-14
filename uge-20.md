@@ -43,7 +43,17 @@ gruppen snakker i 5 min hver. Derefter er det den individuelle del af eksamen.
   
 
 
+# Torsdag- Projektarbejde  
 
+### Sted:               
+### Tidspunkt:            
+### Tilstede:             
+
+## Forberedelse: Kig på VUM: https://socialstyrelsen.dk/tvaergaende-omrader/sagsbehandling/voksenudredningsmetoden  
+
+## Dagsorden:  
+  
+## Referat:  
   
 # Fredag - Projektarbejde  
 
