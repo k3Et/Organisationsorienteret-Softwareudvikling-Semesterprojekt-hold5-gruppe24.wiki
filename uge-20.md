@@ -1,19 +1,17 @@
-Gruppelog: Forslag til skabelon
-  
-Titel - Uge xx  
+Titel - Uge 20
   
 # Tirsdag - Projektarbejde  
 ### Sted: Thorvalds              
 ### Tidspunkt: 10:00     
 ### Tilstede: Alle       
 
-## Forberedelse:  
+## Forberedelse:   
 
 ## Dagsorden:  
 
 ## Referat:  
   
-# Tirsdag - Vejledermøde  
+# Tirsdag - møde omkring eksamen  
 
 ### Sted:            
 ### Tidspunkt:        
