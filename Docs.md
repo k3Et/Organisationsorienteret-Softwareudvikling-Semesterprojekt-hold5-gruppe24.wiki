@@ -21,3 +21,6 @@ Diagrammer, der mangler:
 
 RapportBacklog:
 - https://docs.google.com/document/d/1EF4PshuS83uOIyOjSAqfkq3b6rOyahXlwJqVqP7ZTYY/edit
+
+Latex Table Generator:
+- https://www.tablesgenerator.com/#
