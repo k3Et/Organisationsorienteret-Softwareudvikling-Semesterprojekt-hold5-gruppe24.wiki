@@ -35,6 +35,8 @@ gruppen snakker i 5 min hver. Derefter er det den individuelle del af eksamen.
 * Vi skal lave et ordentlig implementerings-afsnit hvor vi har sat det vigtigste kode ind. Evt gøre ligesom det model vi havde i GSE, hvor vi viser klassediagrammet og viser hvordan vi har implementeret det.
 * Inceptionsdokumentet talte åbenbart 20%
 * Husk refleksionsdokumentet/efterskrift 
+* Vi skal tage udgangspunkt i eksisterende viden fra VUM
+*
 * **Vi skal generelt tjekke PowerPointen og se om vi har styr på alle punkterne**
 
 * Spg, kan det passe at vi skulle have lavet databasen igennem Java??
