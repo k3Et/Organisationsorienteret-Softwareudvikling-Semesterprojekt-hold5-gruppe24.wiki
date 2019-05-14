@@ -23,6 +23,18 @@ PowerPoint: https://docs.google.com/presentation/d/12iYE0qKTcMKpT3vEPFxo99yNy9Pq
 
   
 ## Referat:  
+* Tjek Q&A 
+* Vi skal aflevere på SDU-assignment
+* SQLfil, skal bruges til at kunne lave og arbejde med de brugte tables
+* Aflevere senest d. 29. maj
+* Tjek "Retningslinjer i Dahl m.fl. (2016): Styrk projektarbejdet, kap." (mener jeg har set at det var kap. 9)
+*  der er en der skal aflevere, personen skal altså sende kvitteringen rundt i gruppen
+* navngivning til rapporten: Filnavn: [Sem+Grp] Projektrapport
+* 10 min software præsentation, evt tage vores poster med som kan hænge så censor kan få et bedre indtryg af projektet.
+gruppen snakker i 5 min hver. Derefter er det den individuelle del af eksamen.
+
+
+
   
 # Fredag - Projektarbejde  
 
