@@ -36,6 +36,8 @@ gruppen snakker i 5 min hver. Derefter er det den individuelle del af eksamen.
 * Inceptionsdokumentet talte åbenbart 20%
 * Husk refleksionsdokumentet/efterskrift 
 * **Vi skal generelt tjekke PowerPointen og se om vi har styr på alle punkterne**
+
+* Spg, kan det passe at vi skulle have lavet databasen igennem Java??
   
 
 
