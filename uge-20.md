@@ -32,7 +32,9 @@ PowerPoint: https://docs.google.com/presentation/d/12iYE0qKTcMKpT3vEPFxo99yNy9Pq
 * navngivning til rapporten: Filnavn: [Sem+Grp] Projektrapport
 * 10 min software præsentation, evt tage vores poster med som kan hænge så censor kan få et bedre indtryg af projektet.
 gruppen snakker i 5 min hver. Derefter er det den individuelle del af eksamen.
-* Vi skal lave et ordentlig implementerings-afsnit hvor vi har sat det vigtigste kode ind. Evt gøre ligesom det model vi havde i GSE, hvor vi viser klassediagrammet og viser hvordan vi har implementeret det.'
+* Vi skal lave et ordentlig implementerings-afsnit hvor vi har sat det vigtigste kode ind. Evt gøre ligesom det model vi havde i GSE, hvor vi viser klassediagrammet og viser hvordan vi har implementeret det.
+* Inceptionsdokumentet talte åbenbart 20%
+* Husk refleksionsdokumentet/efterskrift 
 * **Vi skal generelt tjekke PowerPointen og se om vi har styr på alle punkterne**
   
 
