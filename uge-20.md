@@ -43,15 +43,16 @@ gruppen snakker i 5 min hver. Derefter er det den individuelle del af eksamen.
   
 # Onsdag- Projektarbejde  
 
-### Sted:               
-### Tidspunkt:            
-### Tilstede:             
+### Sted:  TEK             
+### Tidspunkt: 8:00         
+### Tilstede: ALLE             
 
 ## Forberedelse:  
 
 ## Dagsorden:  
   
 ## Referat:  
+https://scontent-arn2-1.xx.fbcdn.net/v/t1.15752-9/60170049_2106988686066151_4075172808483667968_n.jpg?_nc_cat=106&_nc_ht=scontent-arn2-1.xx&oh=d0ff7a68b037326e11459156b8128677&oe=5D6B75E1
 
 # Torsdag- Projektarbejde  
 
