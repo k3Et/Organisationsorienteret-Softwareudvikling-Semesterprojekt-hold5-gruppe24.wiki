@@ -1,5 +1,3 @@
-Titel - Uge 21  
-  
 # Mandag - Projektarbejde  
 ### Sted:          Ø28-507a-2    
 ### Tidspunkt:        08:00
