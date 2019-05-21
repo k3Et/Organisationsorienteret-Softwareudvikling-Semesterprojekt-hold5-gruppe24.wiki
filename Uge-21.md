@@ -52,6 +52,8 @@
 - Lad være med at bruge for meget tid på en enkelt ting. 
 - Det skal være en samtale. Ikke en spørgetime for vejleder og censor. 
 - Når vi siger noget, skal vi have styr på hvad vi siger. (Problemtræ xD)
+- Diskussion - kig på feedback fra tidligere  
+
   
 # Fredag - Projektarbejde  
 
