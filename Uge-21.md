@@ -17,7 +17,7 @@
 
 # Tirsdag - Projektarbejde  
 
-### Sted:               
+### Sted:           Ø8-701-1    
 ### Tidspunkt:   10:00         
 ### Tilstede:     Victor, Rami, Patrick, Benjamin, Sebastian.        
 
@@ -31,11 +31,9 @@
 
 # Tirsdag - Vejledermøde  
 
-### Sted:            
+### Sted:      Ø8-701-1      
 ### Tidspunkt:  13:00      
-### Tilstede:   Victor, Rami, Patrick, Sebastian, Benjamin.      
-
-## Forberedelse:     
+### Tilstede:   Victor, Rami, Patrick, Sebastian, Benjamin.         
 
 ## Dagsorden:
 - Kig af struktur af rapport.
@@ -53,7 +51,7 @@
 - Eksamen: Samme form som sidst. 10 min til at snakke om hvad som helst. Vælg noget vi synes er spændende/vil snakke om og ved en del om. Brug tiden på det! Hvad har vi gjort, hvordan har vi brugt det?
 - Lad være med at bruge for meget tid på en enkelt ting. 
 - Det skal være en samtale. Ikke en spørgetime for vejleder og censor. 
-- Når vi siger noget, skal vi have styr på hvad vi siger. (Problemtræ)
+- Når vi siger noget, skal vi have styr på hvad vi siger. (Problemtræ xD)
   
 # Fredag - Projektarbejde  
 
