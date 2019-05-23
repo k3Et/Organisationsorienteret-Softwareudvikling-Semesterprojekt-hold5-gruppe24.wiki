@@ -61,19 +61,19 @@
 ### Tilstede:         Victor, Patrick, Sebastian, Benjamin.    
 
 ## Forberedelse:  
--Null.
+- Null.
 
 ## Dagsorden:  
--Rapportarbejde.
+- Rapportarbejde.
   
 ## Referat:
 ### Viderearbejde:
--Analyse.
--Detaljeret kravspecifikation.
--Smårettelser og delkonklusioner.
+- Analyse.
+- Detaljeret kravspecifikation.
+- Smårettelser og delkonklusioner.
 ### FÆRDIG: 
--Den statiske side af designmodel.
--De sidste sekvensdiagrammer blev færdige.
+- Den statiske side af designmodel.
+- De sidste sekvensdiagrammer blev færdige.
   
 # Fredag - Projektarbejde  
 
@@ -82,7 +82,7 @@
 ### Tilstede:             
 
 ## Forberedelse:  
--Dan et overblik over hvor meget vi mangler.
+- Dan et overblik over hvor meget vi mangler.
 
 ## Dagsorden:  
   
