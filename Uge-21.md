@@ -54,6 +54,26 @@
 - Når vi siger noget, skal vi have styr på hvad vi siger. (Problemtræ xD)
 - Diskussion - kig på feedback fra tidligere  
 
+# Torsdag - Projektarbejde  
+
+### Sted:        Discord      
+### Tidspunkt:        18:00    
+### Tilstede:         Victor, Patrick, Sebastian, Benjamin.    
+
+## Forberedelse:  
+-Null.
+
+## Dagsorden:  
+-Rapportarbejde.
+  
+## Referat:
+Viderearbejde:
+-Analyse.
+-Detaljeret kravspecifikation.
+-Smårettelser og delkonklusioner.
+FÆRDIG: 
+-Den statiske side af designmodel.
+-De sidste sekvensdiagrammer blev færdige.
   
 # Fredag - Projektarbejde  
 
@@ -62,6 +82,7 @@
 ### Tilstede:             
 
 ## Forberedelse:  
+-Dan et overblik over hvor meget vi mangler.
 
 ## Dagsorden:  
   
