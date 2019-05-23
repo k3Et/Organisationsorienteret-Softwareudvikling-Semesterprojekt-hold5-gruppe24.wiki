@@ -67,11 +67,11 @@
 -Rapportarbejde.
   
 ## Referat:
-###Viderearbejde:
+### Viderearbejde:
 -Analyse.
 -Detaljeret kravspecifikation.
 -Smårettelser og delkonklusioner.
-###FÆRDIG: 
+### FÆRDIG: 
 -Den statiske side af designmodel.
 -De sidste sekvensdiagrammer blev færdige.
   
