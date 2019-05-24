@@ -77,13 +77,13 @@
   
 # Fredag - Projektarbejde  
 
-### Sted:               
-### Tidspunkt:            
-### Tilstede:             
+### Sted:       Discord        
+### Tidspunkt:         10:00   
+### Tilstede:             Victor, Rami, Benjamin, Patrick, Sebastian
 
 ## Forberedelse:  
 - Dan et overblik over hvor meget vi mangler.
 
 ## Dagsorden:  
-  
+  - Bliv så færdig med rapporten at den kun mangler en gennemlæsning.
 ## Referat:  
